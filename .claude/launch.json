@@ -6,6 +6,12 @@
       "runtimeExecutable": "python",
       "runtimeArgs": ["-m", "http.server", "3333"],
       "port": 3333
+    },
+    {
+      "name": "flight-topics-app",
+      "runtimeExecutable": "streamlit",
+      "runtimeArgs": ["run", "flight-topics-app/app.py", "--server.port", "8502", "--server.headless", "true"],
+      "port": 8502
     }
   ]
 }
