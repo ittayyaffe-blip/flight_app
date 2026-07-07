@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RevOps Playbook — RevOps OS</title>
+<meta name="description" content="The complete RevOps playbook: role definition, revenue engine design, forecasting methodology, operating cadence, and performance optimization.">
+<meta property="og:title" content="RevOps Playbook — RevOps OS">
+<meta property="og:description" content="The complete RevOps operating playbook for SMB tech companies: role, revenue engine, forecasting, cadence, and optimization.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">ROS</div>
+      <div class="logo-text-wrap">
+        <div class="logo-name">RevOps OS</div>
+        <div class="logo-tagline">Revenue Operating System</div>
+      </div>
+    </a>
+    <nav class="nav-primary">
+      <a href="index.html">Home</a>
+      <a href="playbook.html" class="active">RevOps Playbook</a>
+      <a href="metrics.html">Metrics &amp; Benchmarks</a>
+      <a href="stack.html">Tools &amp; Stack</a>
+      <a href="reporting.html">Reporting</a>
+      <a href="planning.html">Planning</a>
+      <a href="ai.html">AI in RevOps</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">☾</button>
+      <button class="icon-btn" data-search aria-label="Search (⌘K)">⌕</button>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="metrics.html" class="btn btn-outline">View Benchmarks</a>
+      <a href="reporting.html" class="btn btn-primary">Templates</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-wrap">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sb-group">
+      <div class="sb-group-label">Role of RevOps</div>
+      <nav>
+        <a href="#role" class="sb-link"><span class="dot"></span>What RevOps Actually Is</a>
+        <a href="#great" class="sb-link"><span class="dot"></span>What Great Looks Like</a>
+        <a href="#responsibilities" class="sb-link"><span class="dot"></span>Responsibilities</a>
+        <a href="#operating-model" class="sb-link"><span class="dot"></span>Operating Model</a>
+        <a href="#maturity" class="sb-link"><span class="dot"></span>Maturity Model</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Revenue Engine</div>
+      <nav>
+        <a href="#revenue-engine" class="sb-link"><span class="dot"></span>Funnel Design</a>
+        <a href="#pipeline-structure" class="sb-link"><span class="dot"></span>Pipeline Structure</a>
+        <a href="#routing" class="sb-link"><span class="dot"></span>Routing &amp; SLAs</a>
+        <a href="#territories" class="sb-link"><span class="dot"></span>Territories &amp; Comp</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Forecasting</div>
+      <nav>
+        <a href="#forecasting" class="sb-link"><span class="dot"></span>Forecast Methodology</a>
+        <a href="#pipeline-coverage" class="sb-link"><span class="dot"></span>Pipeline Coverage</a>
+        <a href="#accuracy" class="sb-link"><span class="dot"></span>Accuracy &amp; Bias</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Operating Cadence</div>
+      <nav>
+        <a href="#cadence" class="sb-link"><span class="dot"></span>Overview</a>
+        <a href="#cadence-daily" class="sb-link"><span class="dot"></span>Daily</a>
+        <a href="#cadence-weekly" class="sb-link"><span class="dot"></span>Weekly</a>
+        <a href="#cadence-monthly" class="sb-link"><span class="dot"></span>Monthly (MBR)</a>
+        <a href="#cadence-quarterly" class="sb-link"><span class="dot"></span>Quarterly (QBR)</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Optimization</div>
+      <nav>
+        <a href="#optimization" class="sb-link"><span class="dot"></span>Conversion Improvement</a>
+        <a href="#velocity" class="sb-link"><span class="dot"></span>Pipeline Velocity</a>
+        <a href="#rep-productivity" class="sb-link"><span class="dot"></span>Rep Productivity</a>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+    <div class="content">
+
+      <!-- PAGE HEADER -->
+      <div class="pg-header">
+        <div class="label">RevOps Playbook</div>
+        <h1>The Revenue Operating System</h1>
+        <p class="lead">A complete, opinionated operating guide for RevOps leaders at SMB tech companies scaling from $10M to $100M ARR. Every section includes benchmarks. Every claim has a number.</p>
+      </div>
+
+      <!-- ROLE OF REVOPS -->
+      <section class="section" id="role">
+        <h2>What RevOps Actually Is</h2>
+        <p>Revenue Operations is the operational architecture that aligns Sales, Marketing, and Customer Success around shared data, process, and technology to drive predictable, scalable revenue growth.</p>
+        <p>RevOps is <strong>not</strong> a support function. It is not "the team that manages Salesforce." It is not a reporting analyst. At its ceiling, RevOps is the operating authority for how revenue is generated — defining the process, enforcing the standards, and diagnosing the gaps before they become misses.</p>
+
+        <div class="callout callout-danger">
+          <div class="label callout-label">Common Mistake</div>
+          <p>Most companies hire their first RevOps person to fix a Salesforce problem. This creates a systems administrator, not a revenue operator. The function's mandate must be set before the hire, not after.</p>
+        </div>
+
+        <h3>The three things RevOps owns</h3>
+        <div class="section" style="margin-bottom:0">
+          <div class="info-row">
+            <div class="info-label">Process</div>
+            <div class="info-value">Stage definitions, entry/exit criteria, SLAs, qualification standards, handoff protocols. The rules that govern how revenue moves through the system.</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Data &amp; Systems</div>
+            <div class="info-value">CRM architecture, data model, field enforcement, integrations, reporting layer. The infrastructure that makes the process visible and measurable.</div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">Insights &amp; Enablement</div>
+            <div class="info-value">Forecasting, pipeline analysis, performance diagnosis, quota modeling, and the recommendations that let GTM leaders make better decisions faster.</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- WHAT GREAT LOOKS LIKE -->
+      <section class="section" id="great">
+        <h2>What Great Looks Like</h2>
+        <p>Great RevOps is invisible to the sales team and invaluable to leadership. Reps follow a process they didn't design and can't imagine working without. Leaders get accurate forecasts on Monday morning. Decisions are made with data, not politics.</p>
+
+        <div class="metric-grid">
+          <div class="metric-card">
+            <div class="mc-label">Forecast Accuracy</div>
+            <div class="mc-value">92%+</div>
+            <div class="mc-sub">Elite threshold. Good is 85–90%.</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">CRM Data Integrity</div>
+            <div class="mc-value">95%+</div>
+            <div class="mc-sub">Required fields populated and accurate.</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">Process Compliance</div>
+            <div class="mc-value">85%+</div>
+            <div class="mc-sub">Reps following defined stage process.</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">Quota Attainment</div>
+            <div class="mc-value">70%+</div>
+            <div class="mc-sub">% of reps at or above quota.</div>
+          </div>
+        </div>
+
+        <div class="callout callout-insight">
+          <div class="label callout-label">Key Insight</div>
+          <p>If fewer than 70% of your reps are hitting quota, the problem is usually not the reps. It's territory design, quota setting methodology, or ramp expectations — all of which RevOps owns.</p>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- RESPONSIBILITIES -->
+      <section class="section" id="responsibilities">
+        <h2>RevOps Responsibilities by Stage</h2>
+        <p>The RevOps mandate expands as a company scales. Building for the wrong stage is a common failure mode — over-engineering at $15M or under-investing at $60M.</p>
+
+        <div class="bm-table">
+          <table>
+            <thead>
+              <tr>
+                <th>ARR Stage</th>
+                <th>Team Size</th>
+                <th>Primary Focus</th>
+                <th>Key Output</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">$10M – $25M</td>
+                <td>1 RevOps analyst or manager</td>
+                <td>CRM foundation, basic reporting, process documentation</td>
+                <td>Weekly pipeline report, clean CRM</td>
+              </tr>
+              <tr>
+                <td class="col-metric">$25M – $50M</td>
+                <td>2–3 (manager + analysts)</td>
+                <td>Forecasting methodology, territory design, comp modeling</td>
+                <td>Forecast calls, QBR deck, quota model</td>
+              </tr>
+              <tr>
+                <td class="col-metric">$50M – $75M</td>
+                <td>4–6 (director + team)</td>
+                <td>Full GTM alignment, attribution, capacity planning</td>
+                <td>Annual plan, board metrics, GTM strategy</td>
+              </tr>
+              <tr>
+                <td class="col-metric">$75M – $100M</td>
+                <td>6–10 (VP + specialization)</td>
+                <td>Strategic advisory, AI/automation, multi-product ops</td>
+                <td>RevOps as GTM co-designer, not executor</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- OPERATING MODEL -->
+      <section class="section" id="operating-model">
+        <h2>Operating Model</h2>
+        <p>The RevOps operating model defines who RevOps reports to, how it interacts with GTM functions, and what decisions it owns versus influences.</p>
+
+        <h3>Reporting structure</h3>
+        <p>At $10M–$40M ARR, RevOps typically reports to the CRO or VP of Sales. At $40M+ ARR, the correct reporting line is the CFO or CEO. A RevOps function that reports to sales will optimize for sales — not for revenue.</p>
+
+        <h3>Decision rights</h3>
+        <div class="info-row">
+          <div class="info-label">RevOps Decides</div>
+          <div class="info-value">CRM architecture, stage definitions, data standards, reporting methodology, tech stack selection, forecast process</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">RevOps Recommends</div>
+          <div class="info-value">Territory design, quota levels, headcount timing, ICP definition, pricing and packaging changes</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">RevOps Supports</div>
+          <div class="info-value">Sales hiring, marketing campaign planning, CS renewal strategy — RevOps provides data and analysis, not direction</div>
+        </div>
+
+        <div class="callout callout-warning">
+          <div class="label callout-label">Watch Out</div>
+          <p>RevOps without enforcement authority is just reporting. If RevOps cannot require a field to be filled before a deal moves to the next stage, it cannot ensure data quality — and if the data is wrong, every insight built on it is wrong too.</p>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- MATURITY MODEL -->
+      <section class="section" id="maturity">
+        <h2>RevOps Maturity Model</h2>
+        <p>Use this model to locate where your function is today and identify the specific capabilities needed to advance one level.</p>
+
+        <div class="bm-table">
+          <table>
+            <thead>
+              <tr><th>Level</th><th>Name</th><th>Characteristics</th><th>Next Step</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">Level 1</td>
+                <td><span class="badge badge-bad">Chaos</span></td>
+                <td>Spreadsheet forecasting, no defined stages, data lives in email and memory</td>
+                <td>Implement CRM with enforced required fields</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Level 2</td>
+                <td><span class="badge badge-warn">Basic Tracking</span></td>
+                <td>CRM in use, basic reporting, inconsistent data, forecast is rep's gut feel</td>
+                <td>Define stage criteria, build weekly pipeline review cadence</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Level 3</td>
+                <td><span class="badge badge-accent">Predictable</span></td>
+                <td>Consistent process, reliable forecasting, monthly MBR with decisions</td>
+                <td>Add attribution, territory modeling, quota-setting methodology</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Level 4</td>
+                <td><span class="badge badge-good">Scalable</span></td>
+                <td>Data-driven at all levels, automated reports, RevOps shapes GTM strategy</td>
+                <td>Add AI-assisted forecasting, advanced attribution, capacity planning</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Level 5</td>
+                <td><span class="badge badge-elite">Optimized</span></td>
+                <td>AI-augmented operations, full funnel visibility, RevOps drives GTM design</td>
+                <td>Continuous improvement loop, external benchmarking</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- REVENUE ENGINE -->
+      <section class="section" id="revenue-engine">
+        <h2>Revenue Engine Design</h2>
+        <p>The revenue engine is the complete model of how your company acquires, retains, and expands customers. RevOps is the function that designs, operates, and improves it.</p>
+
+        <h3 id="pipeline-structure">Pipeline Structure</h3>
+        <p>A pipeline stage is only meaningful if it has a clear definition of what must be true for a deal to enter and exit. Stages without criteria are categories — and categories don't predict revenue.</p>
+
+        <div class="bm-table">
+          <table>
+            <thead>
+              <tr><th>Stage</th><th>Entry Criteria</th><th>Exit Criteria</th><th>Probability</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">1 — Discovery</td>
+                <td>Meeting completed, pain confirmed</td>
+                <td>Champion identified, next step scheduled</td>
+                <td>10%</td>
+              </tr>
+              <tr>
+                <td class="col-metric">2 — Qualification</td>
+                <td>MEDDIC/BANT confirmed</td>
+                <td>Economic buyer engaged, timeline confirmed</td>
+                <td>25%</td>
+              </tr>
+              <tr>
+                <td class="col-metric">3 — Solution Design</td>
+                <td>EB meeting held, use case defined</td>
+                <td>Proposal sent and verbally accepted</td>
+                <td>50%</td>
+              </tr>
+              <tr>
+                <td class="col-metric">4 — Negotiation</td>
+                <td>Verbal agreement on scope and price</td>
+                <td>Legal/procurement engaged, MSA in review</td>
+                <td>75%</td>
+              </tr>
+              <tr>
+                <td class="col-metric">5 — Closed Won</td>
+                <td>Contract signed</td>
+                <td>—</td>
+                <td>100%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="routing">Routing &amp; SLAs</h3>
+        <p>Response time is a conversion lever. Every hour of delay in lead response reduces conversion probability. SLAs must be measurable, enforced, and reported on weekly.</p>
+
+        <div class="cadence-list">
+          <div class="cadence-item">
+            <span class="cadence-tag">Marketing → SDR</span>
+            <div class="cadence-body">
+              <h4>Lead Response SLA: &lt;4 hours</h4>
+              <p>MQL to first SDR touch. Every hour of delay beyond 4 reduces connect rate by ~15%. Best-in-class teams target &lt;1 hour for inbound demo requests.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">SDR → AE</span>
+            <div class="cadence-body">
+              <h4>Handoff SLA: &lt;24 hours</h4>
+              <p>From SAL acceptance to AE first contact. Handoff without context kills discovery quality. Require a meeting summary field completed before handoff is valid.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">AE → CS</span>
+            <div class="cadence-body">
+              <h4>Post-Close Handoff: &lt;5 business days</h4>
+              <p>Sales-to-CS handoff is the most under-managed SLA in most companies. Poor handoff = poor onboarding = poor retention. Handoff doc must be complete before deal is marked Closed Won.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="territories">Territories &amp; Comp Logic</h3>
+        <p>Territory design is a revenue architecture decision, not just a sales ops task. Imbalanced territories create unfair quota attainment distributions, hide true rep performance, and distort pipeline health metrics.</p>
+
+        <div class="callout callout-insight">
+          <div class="label callout-label">Principle</div>
+          <p><strong>Quota should be set as a function of territory potential, not revenue targets.</strong> Setting quotas top-down from a board number without validating coverage against territory capacity is the leading cause of &gt;50% miss rates in Q4.</p>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- FORECASTING -->
+      <section class="section" id="forecasting">
+        <h2>Forecasting Methodology</h2>
+        <p>Forecasting is not a math problem. It is a discipline problem. The methodology matters far less than the consistency and rigor of execution. A simple methodology applied with discipline beats a sophisticated model applied inconsistently.</p>
+
+        <h3>Three-Scenario Approach</h3>
+        <p>Every forecast submission should include three numbers — not one. A single number encourages anchoring, political inflation, and avoidance of downside scenarios.</p>
+
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Scenario</th><th>Definition</th><th>Pipeline Required</th><th>Usage</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">Conservative</td>
+                <td>Only deals with clear path to close, late-stage, committed</td>
+                <td>1.5× target</td>
+                <td>Downside planning, cash management</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Base</td>
+                <td>Expected close of qualified pipeline at historical win rates</td>
+                <td>3–4× target</td>
+                <td>Operational planning, resource allocation</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Optimistic</td>
+                <td>Includes pull-throughs, late-stage slipped deals, upside scenarios</td>
+                <td>5–6× target</td>
+                <td>Upside scenario planning, GTM investment decisions</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="pipeline-coverage">Pipeline Coverage</h3>
+        <p>Pipeline coverage is the ratio of pipeline value to revenue target. It is the single most important leading indicator of whether a quarter will close on plan.</p>
+
+        <div class="callout callout-danger">
+          <div class="label callout-label">Critical Threshold</div>
+          <p><strong>Pipeline below 3× is not a warning — it is already a structural failure for that period.</strong> At 3× coverage with a 30% win rate, you need every deal to close. There is no buffer for slippage, lost deals, or delayed timelines.</p>
+        </div>
+
+        <div class="metric-grid">
+          <div class="metric-card">
+            <div class="mc-label">Below Threshold</div>
+            <div class="mc-value" style="color:var(--bad)">&lt;3×</div>
+            <div class="mc-sub">High risk of missing quarter</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">Healthy Range</div>
+            <div class="mc-value" style="color:var(--good)">3–5×</div>
+            <div class="mc-sub">Adequate buffer for normal slippage</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">Elite</div>
+            <div class="mc-value" style="color:var(--elite)">5×+</div>
+            <div class="mc-sub">Strong cushion; validate qualification</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">Warning (High)</div>
+            <div class="mc-value" style="color:var(--warn)">&gt;7×</div>
+            <div class="mc-sub">Likely qualification problem or sandbagging</div>
+          </div>
+        </div>
+
+        <h3 id="accuracy">Forecast Accuracy &amp; Bias</h3>
+        <p>Track both accuracy and direction of bias. A team that consistently forecasts 20% high is more manageable than one with random variance. Systematic bias is a process problem; random variance is a data quality problem.</p>
+
+        <div class="info-row">
+          <div class="info-label">How to measure</div>
+          <div class="info-value">Accuracy = 1 – |Actual – Forecast| / Forecast. Measure at week 1, 4, 8, and close of quarter. Track by rep, segment, and region.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">High-bias (over-forecast)</div>
+          <div class="info-value">Reps inflate commit to avoid manager scrutiny. Fix with deal inspection, not pressure. The inspection process should surface risk, not punish honesty.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Low-bias (under-forecast)</div>
+          <div class="info-value">Usually sandbagging — reps protecting themselves from being held to high numbers. Fix with quota methodology and comp structure, not forecast process.</div>
+        </div>
+
+        <div class="snapshot">
+          <div class="snapshot-lbl">Before / After — $28M ARR DevOps SaaS</div>
+          <p>Missing quarterly forecast by an average of 35% over four consecutive quarters. Root cause: AEs submitted single-number commits with no pipeline backing, and no stage-level data validation existed. After implementing three-scenario forecasting, adding required CRM fields for close date, next step, and economic buyer access before Stage 3, and running a weekly 60-minute deal inspection meeting — forecast accuracy moved from 65% to 89% within two quarters. The process change cost zero additional headcount.</p>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- OPERATING CADENCE -->
+      <section class="section" id="cadence">
+        <h2>Operating Cadence</h2>
+        <p>An operating cadence is the rhythm of structured decision-making events that keep a revenue organization aligned and moving. Without cadence, teams react. With cadence, they operate.</p>
+        <p>The four-level cadence — daily, weekly, monthly, quarterly — is the minimum viable operating system for any RevOps function serving a $10M+ ARR company.</p>
+      </section>
+
+      <section class="section" id="cadence-daily" style="margin-top:var(--sp-4)">
+        <h3>Daily</h3>
+        <div class="cadence-list">
+          <div class="cadence-item">
+            <span class="cadence-tag">Daily</span>
+            <div class="cadence-body">
+              <h4>Pipeline Hygiene Check</h4>
+              <p>Automated check for deals missing required fields, deals with no activity in 7+ days, deals in stage too long (vs. average sales cycle). Auto-flag and notify AE + manager. This is not a meeting — it's a system.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">Daily</span>
+            <div class="cadence-body">
+              <h4>Deal Update Digest</h4>
+              <p>Automated summary of stage movements, new opportunities created, and deals closed. Sent to sales leadership at 8am. No human intervention required — this is a reporting system, not a status meeting.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="cadence-weekly" style="margin-top:var(--sp-4)">
+        <h3>Weekly</h3>
+        <div class="cadence-list">
+          <div class="cadence-item">
+            <span class="cadence-tag">60 min</span>
+            <div class="cadence-body">
+              <h4>Pipeline Review — Sales Leadership</h4>
+              <p><strong>Attendees:</strong> CRO, VP Sales, AE managers, RevOps.<br>
+              <strong>Agenda:</strong> (1) Coverage check by segment — 10min. (2) Deals moving forward vs. stalling — 20min. (3) Deals at risk with mitigation plan — 15min. (4) Forecast update from each manager — 15min.<br>
+              <strong>Output:</strong> Updated forecast, list of at-risk deals with owners, pipeline gap if any.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">30 min</span>
+            <div class="cadence-body">
+              <h4>Forecast Call — C-Suite</h4>
+              <p><strong>Attendees:</strong> CEO, CRO, CFO, RevOps.<br>
+              <strong>Agenda:</strong> Three-scenario update, key risks, any resource decisions needed.<br>
+              <strong>Output:</strong> Single version of the truth on forecast heading into the week.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="cadence-monthly" style="margin-top:var(--sp-4)">
+        <h3>Monthly — Business Review (MBR)</h3>
+        <div class="cadence-item">
+          <span class="cadence-tag">90 min</span>
+          <div class="cadence-body">
+            <h4>Monthly Business Review Structure</h4>
+            <p><strong>Attendees:</strong> Full GTM leadership (Sales, Marketing, CS, Finance, RevOps).<br>
+            <strong>Agenda:</strong><br>
+            — Revenue performance vs. plan (month and YTD): 20min<br>
+            — Funnel health: MQL volume, conversion rates, CAC: 20min<br>
+            — Pipeline health and coverage for coming 60 days: 15min<br>
+            — Customer health: churn risk, expansion pipeline, NRR trend: 15min<br>
+            — GTM decisions and action items: 20min<br>
+            <strong>Output:</strong> Written summary with decisions, owners, and deadlines. No summary = meeting didn't happen.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="cadence-quarterly" style="margin-top:var(--sp-4)">
+        <h3>Quarterly — QBR</h3>
+        <p>The QBR is the most important cadence event. It is both a backward review and a forward operating plan. See <a href="reporting.html#qbr" class="text-accent">Reporting → QBR Structure</a> for the complete agenda and template.</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- OPTIMIZATION -->
+      <section class="section" id="optimization">
+        <h2>Performance Optimization</h2>
+
+        <h3 id="velocity">Pipeline Velocity</h3>
+        <p>Pipeline velocity is the single most actionable metric for diagnosing revenue engine health. It combines four inputs into one number that predicts revenue output.</p>
+
+        <div class="callout callout-insight">
+          <div class="label callout-label">Formula</div>
+          <p><strong>Pipeline Velocity = (# Opportunities × Win Rate × Average Deal Size) ÷ Sales Cycle Length (days)</strong><br><br>
+          This tells you how much revenue is generated per day from your current pipeline. To increase velocity, you can increase any of the three numerator inputs or decrease sales cycle length.</p>
+        </div>
+
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Lever</th><th>Intervention</th><th>Typical Impact</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">Win Rate</td>
+                <td>Improve discovery quality, better ICP targeting, deal inspection process</td>
+                <td>5–10pp improvement in 2 quarters</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Deal Size</td>
+                <td>Multi-threading, expanded use case, packaging adjustments</td>
+                <td>15–30% increase with multi-threading</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Volume</td>
+                <td>Top-of-funnel investment, SDR headcount, ICP expansion</td>
+                <td>Variable — depends on capacity</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Sales Cycle</td>
+                <td>Mutual action plans, earlier EB access, procurement pre-qualification</td>
+                <td>10–20% reduction in 1–2 quarters</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="rep-productivity">Rep Productivity</h3>
+        <p>Rep productivity is not just quota attainment. It is the complete picture of how a rep is using their time and what outputs that time produces.</p>
+
+        <div class="info-row">
+          <div class="info-label">Quota Attainment</div>
+          <div class="info-value">Target: &gt;70% of reps at quota. Below 60% = quota-setting problem. Above 90% = quota too easy or sandbagging.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Activity Ratios</div>
+          <div class="info-value">Calls-to-meetings, meetings-to-opportunities, proposals-to-closes. Falling ratios signal skill gaps or territory problems — not effort problems.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Ramp Time</div>
+          <div class="info-value">SMB AE full productivity benchmark: 3–4 months. Mid-Market: 4–6 months. Enterprise: 6–9 months. Track ramp cohort performance monthly.</div>
+        </div>
+
+        <div class="callout callout-warning">
+          <div class="label callout-label">Watch Out</div>
+          <p>Most dashboards exist to <em>explain</em> revenue failure, not prevent it. If your weekly pipeline review surfaces problems that are already lost, your review cadence is too slow or your data is too stale. Real-time CRM hygiene scoring is the fix.</p>
+        </div>
+
+        <div class="snapshot">
+          <div class="snapshot-lbl">Before / After — $45M ARR B2B Marketplace</div>
+          <p>Win rate had fallen from 28% to 18% over six months despite strong inbound volume. Deal inspection during the new weekly pipeline review revealed that 60% of Stage 3+ opportunities had no confirmed economic buyer access — AEs were selling to champions who couldn't sign. After adding "EB confirmed" as a required field before Stage 3 and instituting structured weekly deal inspection at Stage 3 and above, win rate recovered to 26% in three quarters. No change to ICP, pricing, or product.</p>
+        </div>
+      </section>
+
+    </div><!-- /content -->
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">ROS</div>
+          <div class="logo-text-wrap">
+            <div class="logo-name">RevOps OS</div>
+            <div class="logo-tagline">Revenue Operating System</div>
+          </div>
+        </div>
+        <p class="footer-desc">The definitive operating playbook for RevOps leaders at SMB tech companies scaling from $10M to $100M ARR.</p>
+        <p class="footer-author">Curated by <a href="about.html">Ittay Yaffe</a> &middot; Global RevOps Specialist</p>
+      </div>
+      <div class="footer-col">
+        <h4>Playbook</h4>
+        <a href="#role">Role of RevOps</a>
+        <a href="#revenue-engine">Revenue Engine</a>
+        <a href="#forecasting">Forecasting</a>
+        <a href="#cadence">Operating Cadence</a>
+        <a href="#optimization">Optimization</a>
+      </div>
+      <div class="footer-col">
+        <h4>Also In</h4>
+        <a href="metrics.html">Metrics &amp; Benchmarks</a>
+        <a href="stack.html">Tools &amp; Stack</a>
+        <a href="reporting.html">Reporting Templates</a>
+        <a href="planning.html">Planning Models</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="ai.html">AI in RevOps</a>
+        <a href="resources.html">Glossary</a>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 RevOps OS · Built for SMB Tech Revenue Leaders</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

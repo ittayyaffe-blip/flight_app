@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resources &amp; Glossary — RevOps OS</title>
+<meta name="description" content="RevOps glossary, acronym reference, decision frameworks, and key resources for Revenue Operations professionals at SMB tech companies.">
+<meta property="og:title" content="Resources & Glossary — RevOps OS">
+<meta property="og:description" content="RevOps glossary of 30+ terms, MEDDIC/BANT/SPICED frameworks, decision guides, and benchmark cheat sheet.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.glossary-grid { display:flex; flex-direction:column; gap:1px; background:var(--border); border:1px solid var(--border); border-radius:var(--r); overflow:hidden; margin:var(--sp-6) 0; }
+.glossary-item { background:var(--surface); padding:var(--sp-4) var(--sp-6); display:grid; grid-template-columns:200px 1fr; gap:var(--sp-6); align-items:start; transition:background var(--dur); }
+.glossary-item:hover { background:var(--surface-2); }
+.glossary-term { font-size:0.88rem; font-weight:700; color:var(--ink); }
+.glossary-abbr { font-size:0.72rem; color:var(--accent); font-weight:600; letter-spacing:0.04em; margin-top:2px; }
+.glossary-def  { font-size:0.85rem; color:var(--ink-3); line-height:1.65; }
+.alpha-index   { display:flex; flex-wrap:wrap; gap:var(--sp-2); margin-bottom:var(--sp-8); }
+.alpha-btn     { padding:var(--sp-1) var(--sp-3); border:1px solid var(--border); border-radius:var(--r-sm); font-size:0.78rem; font-weight:600; color:var(--muted); background:var(--surface-2); cursor:pointer; transition:all var(--dur); }
+.alpha-btn:hover { border-color:var(--accent); color:var(--accent); background:var(--accent-bg); }
+.framework-card { border:1px solid var(--border); border-radius:var(--r); overflow:hidden; margin:var(--sp-4) 0; }
+.framework-header { background:var(--surface-2); padding:var(--sp-4) var(--sp-6); border-bottom:1px solid var(--border); }
+.framework-header h3 { margin:0; font-size:1rem; }
+.framework-body  { padding:var(--sp-5) var(--sp-6); }
+.framework-row   { display:flex; gap:var(--sp-4); margin-bottom:var(--sp-3); align-items:flex-start; }
+.framework-row:last-child { margin-bottom:0; }
+.framework-key   { width:120px; flex-shrink:0; font-size:0.78rem; font-weight:700; color:var(--ink); background:var(--surface-2); padding:3px var(--sp-2); border-radius:3px; border:1px solid var(--border); text-align:center; }
+.framework-val   { flex:1; font-size:0.85rem; color:var(--ink-3); line-height:1.6; }
+@media(max-width:600px){ .glossary-item { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">ROS</div>
+      <div class="logo-text-wrap">
+        <div class="logo-name">RevOps OS</div>
+        <div class="logo-tagline">Revenue Operating System</div>
+      </div>
+    </a>
+    <nav class="nav-primary">
+      <a href="index.html">Home</a>
+      <a href="playbook.html">RevOps Playbook</a>
+      <a href="metrics.html">Metrics &amp; Benchmarks</a>
+      <a href="stack.html">Tools &amp; Stack</a>
+      <a href="reporting.html">Reporting</a>
+      <a href="planning.html">Planning</a>
+      <a href="ai.html">AI in RevOps</a>
+      <a href="resources.html" class="active">Resources</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">☾</button>
+      <button class="icon-btn" data-search aria-label="Search (⌘K)">⌕</button>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="metrics.html" class="btn btn-outline">Benchmarks</a>
+      <a href="playbook.html" class="btn btn-primary">Playbook</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-wrap">
+  <aside class="sidebar">
+    <div class="sb-group">
+      <div class="sb-group-label">Reference</div>
+      <nav>
+        <a href="#glossary" class="sb-link active"><span class="dot"></span>Full Glossary</a>
+        <a href="#acronyms" class="sb-link"><span class="dot"></span>Acronym Reference</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Frameworks</div>
+      <nav>
+        <a href="#qualification" class="sb-link"><span class="dot"></span>Qualification Frameworks</a>
+        <a href="#decision-frameworks" class="sb-link"><span class="dot"></span>Decision Frameworks</a>
+        <a href="#hiring-decisions" class="sb-link"><span class="dot"></span>Hiring Decision Guide</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Quick Reference</div>
+      <nav>
+        <a href="#benchmark-cheatsheet" class="sb-link"><span class="dot"></span>Benchmark Cheat Sheet</a>
+        <a href="#stack-cheatsheet" class="sb-link"><span class="dot"></span>Stack by Stage (Quick)</a>
+        <a href="#red-flags" class="sb-link"><span class="dot"></span>RevOps Red Flags</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="pg-header">
+        <div class="label">Resources &amp; Reference</div>
+        <h1>Glossary, frameworks, and quick reference</h1>
+        <p class="lead">Every term defined, every acronym decoded, and the decision frameworks used by the best RevOps teams at SMB tech companies. Bookmark this page — you will use it.</p>
+      </div>
+
+      <!-- GLOSSARY -->
+      <section class="section" id="glossary">
+        <h2>Full RevOps Glossary</h2>
+        <p>Definitions written for practitioners, not academics. Every term is defined as it is used in a working RevOps context — not as it appears in a textbook.</p>
+
+        <div class="alpha-index">
+          <span class="alpha-btn">A</span><span class="alpha-btn">B</span><span class="alpha-btn">C</span>
+          <span class="alpha-btn">D</span><span class="alpha-btn">E</span><span class="alpha-btn">F</span>
+          <span class="alpha-btn">G</span><span class="alpha-btn">H</span><span class="alpha-btn">I</span>
+          <span class="alpha-btn">L</span><span class="alpha-btn">M</span><span class="alpha-btn">N</span>
+          <span class="alpha-btn">O</span><span class="alpha-btn">P</span><span class="alpha-btn">Q</span>
+          <span class="alpha-btn">R</span><span class="alpha-btn">S</span><span class="alpha-btn">T</span>
+          <span class="alpha-btn">V</span><span class="alpha-btn">W</span>
+        </div>
+
+        <div class="glossary-grid">
+          <div class="glossary-item">
+            <div><div class="glossary-term">Annual Contract Value</div><div class="glossary-abbr">ACV</div></div>
+            <div class="glossary-def">The annualized value of a subscription contract, regardless of contract length. A 3-year $150K deal has an ACV of $50K. ACV is the standard unit for quota-setting and pipeline valuation in recurring revenue businesses.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Annual Recurring Revenue</div><div class="glossary-abbr">ARR</div></div>
+            <div class="glossary-def">The annualized value of all active subscription contracts. The primary revenue metric for SaaS companies. ARR = MRR × 12. Changes in ARR are driven by new logo ARR, expansion ARR, contraction ARR, and churn ARR.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Average Selling Price</div><div class="glossary-abbr">ASP</div></div>
+            <div class="glossary-def">The average ACV of deals closed in a given period. Rising ASP indicates movement upmarket or successful expansion motions. Falling ASP signals potential ICP drift toward smaller, lower-value customers.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Bookings</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">The total contract value (TCV) of new agreements signed in a period. Bookings is a cash/commitment measure, not a revenue measure. A $300K 3-year deal is $300K in bookings but $100K in ACV and appears in GAAP revenue over 36 months.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">CAC Payback Period</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">The number of months required to recover the cost of acquiring a customer from that customer's gross margin contribution. Formula: CAC ÷ (ACV × Gross Margin %). Target: &lt;18 months. Elite: &lt;12 months.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Champion</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">The internal contact at a prospect who advocates for your solution with their own political capital. Distinct from the economic buyer (who controls budget) and the user (who uses the product). Deals without a named champion close at half the rate of those with one.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Churn Rate</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">The percentage of revenue or customers lost in a given period. Logo churn: # customers lost ÷ # customers at start of period. Revenue churn: ARR lost ÷ ARR at start. These are different numbers — a logo churn of 10% can coexist with an NRR of 115% if retained customers expand.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Close Rate / Win Rate</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">The percentage of sales-qualified opportunities that result in a closed-won deal. Calculated as: Closed Won ÷ (Closed Won + Closed Lost). Target for B2B SaaS SMB: 20–30%. The denominator must exclude deals still open — only measure against resolved opportunities.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Customer Acquisition Cost</div><div class="glossary-abbr">CAC</div></div>
+            <div class="glossary-def">Total sales and marketing spend divided by the number of new customers acquired in the same period. Blended CAC includes all S&amp;M expense. Paid CAC isolates paid channels only. Both are useful; blended CAC is most common for efficiency analysis.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Deal Slippage</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">A deal that was forecast to close in the current quarter but moved to a future quarter. Slippage rate above 20% of committed pipeline is a warning signal. Chronic slippage from the same rep usually indicates close date discipline problems or qualification issues.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Economic Buyer</div><div class="glossary-abbr">EB</div></div>
+            <div class="glossary-def">The individual with budget authority and final decision-making power for a purchase. In MEDDIC, this is the "E." A deal without confirmed economic buyer access is not a qualified opportunity — it is a lead with a proposal.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Expansion ARR</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">Additional recurring revenue generated from existing customers through upsell, cross-sell, or seat expansion. The key driver of NRR above 100%. Expansion ARR has no CAC, making it the most capital-efficient revenue a company can generate.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Forecast Accuracy</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">The closeness of the forecast submitted at a given point in the quarter to the actual revenue closed. Formula: 1 – (|Actual – Forecast| ÷ Forecast). Measured at week 1, 4, 8, and end of quarter. Target: 85–92%. Elite: &gt;92%.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Go-to-Market</div><div class="glossary-abbr">GTM</div></div>
+            <div class="glossary-def">The strategy and execution plan for how a company brings its product to market — covering target customer, sales motion, channels, pricing, and messaging. GTM design is a RevOps input — RevOps must understand the GTM to build operations that support it.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Gross Revenue Retention</div><div class="glossary-abbr">GRR</div></div>
+            <div class="glossary-def">The percentage of prior-period ARR retained from existing customers, excluding any expansion. GRR ceiling is 100% — it cannot exceed 100% because it does not include growth. Formula: (Beginning ARR – Churn – Contraction) ÷ Beginning ARR. Target: &gt;85%.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Ideal Customer Profile</div><div class="glossary-abbr">ICP</div></div>
+            <div class="glossary-def">A data-driven description of the company type most likely to buy, retain, and expand with your product. Defined by firmographic attributes (industry, size, stage, tech stack, geography) and behavioral signals. ICP is a RevOps output — derived from win/loss and NRR cohort analysis, not from sales intuition.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Lead Response Time</div><div class="glossary-abbr">LRT</div></div>
+            <div class="glossary-def">The elapsed time between a lead submitting an inbound form or demonstrating intent and the first human touch from the SDR or AE. Target: &lt;4 hours for standard inbound; &lt;1 hour for demo requests. Every hour of delay reduces connect rate by approximately 15%.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Lifetime Value</div><div class="glossary-abbr">LTV</div></div>
+            <div class="glossary-def">The total revenue expected from a customer over their lifetime with the company. LTV = ACV × (1 ÷ Churn Rate) × Gross Margin. LTV:CAC ratio target: 3–5×. Below 3× is unsustainable. Above 5× may indicate under-investment in growth.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Magic Number</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">A GTM efficiency metric measuring ARR generated per dollar of Sales &amp; Marketing spend. Formula: (Net New ARR × 4) ÷ Prior Quarter S&amp;M Spend. Interpretation: &lt;0.5 = stop scaling; 0.5–0.75 = fix before scaling; 0.75–1.5 = healthy; &gt;1.5 = consider accelerating.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Marketing Qualified Lead</div><div class="glossary-abbr">MQL</div></div>
+            <div class="glossary-def">A lead that has met a defined threshold of engagement or fit that qualifies it for SDR follow-up. The MQL definition must be agreed between Marketing and Sales — and reviewed quarterly. An MQL definition that produces SQLs with &lt;10% conversion rate is too loose.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Monthly Recurring Revenue</div><div class="glossary-abbr">MRR</div></div>
+            <div class="glossary-def">The recurring revenue generated in a single month. MRR is the building block of ARR (ARR = MRR × 12). Track MRR movements monthly: new MRR, expansion MRR, contraction MRR, churned MRR, and reactivated MRR — summing to net MRR change.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Net Revenue Retention</div><div class="glossary-abbr">NRR</div></div>
+            <div class="glossary-def">The percentage of prior-period ARR retained and grown from existing customers, including expansion. Formula: (Beginning ARR + Expansion – Contraction – Churn) ÷ Beginning ARR. NRR above 100% means existing customers are growing faster than they churn. The most important retention metric. Target: &gt;110%. Elite: &gt;125%.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Pipeline Coverage</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">The ratio of total open pipeline value to the revenue target for the period. Formula: Open Pipeline ÷ Revenue Target. A 3× coverage ratio means there is $3 of pipeline for every $1 of target. Target range: 3–5×. Below 3× is a structural risk to closing the quarter.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Pipeline Velocity</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">A composite metric measuring how fast revenue moves through the pipeline. Formula: (# Opportunities × Win Rate × Avg Deal Size) ÷ Sales Cycle (days). Expressed as $/day. Used to diagnose which lever (volume, win rate, deal size, or cycle time) has the most impact on revenue output.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Product Qualified Lead</div><div class="glossary-abbr">PQL</div></div>
+            <div class="glossary-def">A user or account that has reached a defined product usage threshold indicating purchase intent. Used in PLG motions as the primary handoff signal from product to sales. PQL definition must be validated against close rate data — not defined by product instinct alone.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Quota-to-OTE Ratio</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">The ratio of a rep's annual quota to their on-target earnings. A rep with a $600K quota and $120K OTE has a 5× ratio. Target range: 4–6×. Below 4× means the business cannot sustain the comp plan. Above 8× suggests quotas are unattainable or reps are significantly underpaid.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Revenue Operations</div><div class="glossary-abbr">RevOps</div></div>
+            <div class="glossary-def">The function that aligns Sales, Marketing, and Customer Success around shared data, process, and technology to drive predictable, scalable revenue. RevOps owns process design, data governance, systems, and revenue insights. It is an operating authority, not a support function.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Rule of 40</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">A SaaS health metric: ARR Growth Rate % + FCF Margin % ≥ 40. A company growing 60% at -20% FCF margin scores 40. A company growing 20% at 20% FCF margin also scores 40. Used by investors to evaluate the growth/profitability tradeoff. Target: &gt;40. Elite: &gt;60.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Sales Accepted Lead</div><div class="glossary-abbr">SAL</div></div>
+            <div class="glossary-def">An MQL that has been reviewed and accepted by an SDR or AE as meeting minimum qualification criteria. The SAL stage is the handoff point between Marketing and Sales. SAL acceptance rate below 70% signals a Marketing/Sales alignment problem on ICP or lead quality standards.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Sales Qualified Lead</div><div class="glossary-abbr">SQL</div></div>
+            <div class="glossary-def">A lead that has been qualified by Sales (SDR or AE) as having sufficient potential to merit a full sales engagement. The SQL-to-Opportunity conversion rate target is 60–80%. Below 50% indicates either over-qualification at MQL stage or poor SDR conversion skills.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Service Level Agreement</div><div class="glossary-abbr">SLA</div></div>
+            <div class="glossary-def">A defined, measurable commitment between two teams on response time or handoff standards. RevOps owns SLA definition and monitoring. Key SLAs: Marketing → SDR (&lt;4h), SDR → AE (&lt;24h), AE → CS (&lt;5 business days post-close). Unmonitored SLAs are aspirations, not agreements.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Total Addressable Market</div><div class="glossary-abbr">TAM</div></div>
+            <div class="glossary-def">The total revenue opportunity if a company captured 100% of its target market. Used in territory design (territory TAM should be ≥2× quota) and investment decisions. TAM estimates used in board decks are typically bottoms-up (account count × ACV) or tops-down (market size × penetration rate).</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Time to Value</div><div class="glossary-abbr">TTV</div></div>
+            <div class="glossary-def">The elapsed time from contract signature to a customer achieving their first defined value milestone. The primary CS onboarding metric and the leading indicator of retention risk. Target: &lt;45 days for SMB. Elite: &lt;14 days. TTV above 90 days correlates strongly with first-year churn.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Total Contract Value</div><div class="glossary-abbr">TCV</div></div>
+            <div class="glossary-def">The total value of a contract over its full term, including implementation fees and one-time payments. A 3-year $100K/year deal with a $20K implementation fee has a TCV of $320K. TCV and ACV are different — make sure your team knows which one they are reporting.</div>
+          </div>
+          <div class="glossary-item">
+            <div><div class="glossary-term">Win/Loss Analysis</div><div class="glossary-abbr">—</div></div>
+            <div class="glossary-def">A structured analysis of closed deals (won and lost) to identify patterns in why deals close or fail. RevOps should conduct formal win/loss analysis quarterly — using both CRM data and direct customer interviews. The output informs ICP refinement, competitive positioning, and sales methodology adjustments.</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- ACRONYMS -->
+      <section class="section" id="acronyms">
+        <h2>Acronym Quick Reference</h2>
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Acronym</th><th>Full Name</th><th>Context</th></tr></thead>
+            <tbody>
+              <tr><td class="col-metric">ACV</td><td>Annual Contract Value</td><td>Deal sizing, quota setting</td></tr>
+              <tr><td class="col-metric">ARR</td><td>Annual Recurring Revenue</td><td>Primary SaaS revenue metric</td></tr>
+              <tr><td class="col-metric">ASP</td><td>Average Selling Price</td><td>Pricing and market positioning</td></tr>
+              <tr><td class="col-metric">BANT</td><td>Budget, Authority, Need, Timeline</td><td>Sales qualification framework</td></tr>
+              <tr><td class="col-metric">CAC</td><td>Customer Acquisition Cost</td><td>GTM efficiency</td></tr>
+              <tr><td class="col-metric">CLV / LTV</td><td>Customer / Lifetime Value</td><td>Unit economics</td></tr>
+              <tr><td class="col-metric">CRM</td><td>Customer Relationship Management</td><td>System of record</td></tr>
+              <tr><td class="col-metric">CRO</td><td>Chief Revenue Officer</td><td>GTM leadership</td></tr>
+              <tr><td class="col-metric">CS</td><td>Customer Success</td><td>Post-sale retention and expansion</td></tr>
+              <tr><td class="col-metric">CSM</td><td>Customer Success Manager</td><td>CS team role</td></tr>
+              <tr><td class="col-metric">EB</td><td>Economic Buyer</td><td>MEDDIC qualification</td></tr>
+              <tr><td class="col-metric">FCF</td><td>Free Cash Flow</td><td>Financial health, Rule of 40</td></tr>
+              <tr><td class="col-metric">GRR</td><td>Gross Revenue Retention</td><td>Retention (excl. expansion)</td></tr>
+              <tr><td class="col-metric">GTM</td><td>Go-to-Market</td><td>Revenue strategy</td></tr>
+              <tr><td class="col-metric">ICP</td><td>Ideal Customer Profile</td><td>Targeting and qualification</td></tr>
+              <tr><td class="col-metric">LRT</td><td>Lead Response Time</td><td>Inbound SLA</td></tr>
+              <tr><td class="col-metric">MBR</td><td>Monthly Business Review</td><td>Operating cadence</td></tr>
+              <tr><td class="col-metric">MEDDIC</td><td>Metrics, Economic Buyer, Decision Criteria, Decision Process, Identify Pain, Champion</td><td>Enterprise sales qualification</td></tr>
+              <tr><td class="col-metric">MQL</td><td>Marketing Qualified Lead</td><td>Funnel stage</td></tr>
+              <tr><td class="col-metric">MRR</td><td>Monthly Recurring Revenue</td><td>Monthly revenue metric</td></tr>
+              <tr><td class="col-metric">NRR</td><td>Net Revenue Retention</td><td>Retention incl. expansion</td></tr>
+              <tr><td class="col-metric">OTE</td><td>On-Target Earnings</td><td>Rep compensation</td></tr>
+              <tr><td class="col-metric">PLG</td><td>Product-Led Growth</td><td>GTM motion</td></tr>
+              <tr><td class="col-metric">PQL</td><td>Product Qualified Lead</td><td>PLG funnel stage</td></tr>
+              <tr><td class="col-metric">QBR</td><td>Quarterly Business Review</td><td>Operating cadence</td></tr>
+              <tr><td class="col-metric">RevOps</td><td>Revenue Operations</td><td>The function</td></tr>
+              <tr><td class="col-metric">ROI</td><td>Return on Investment</td><td>Value justification</td></tr>
+              <tr><td class="col-metric">SAL</td><td>Sales Accepted Lead</td><td>Funnel stage</td></tr>
+              <tr><td class="col-metric">SDR</td><td>Sales Development Representative</td><td>Pipeline sourcing role</td></tr>
+              <tr><td class="col-metric">SKO</td><td>Sales Kickoff</td><td>Annual sales event</td></tr>
+              <tr><td class="col-metric">SLA</td><td>Service Level Agreement</td><td>Cross-team commitments</td></tr>
+              <tr><td class="col-metric">SMB</td><td>Small and Medium Business</td><td>Market segment</td></tr>
+              <tr><td class="col-metric">SQL</td><td>Sales Qualified Lead</td><td>Funnel stage</td></tr>
+              <tr><td class="col-metric">TAM</td><td>Total Addressable Market</td><td>Market sizing</td></tr>
+              <tr><td class="col-metric">TCV</td><td>Total Contract Value</td><td>Bookings measure</td></tr>
+              <tr><td class="col-metric">TTV</td><td>Time to Value</td><td>CS onboarding metric</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- QUALIFICATION FRAMEWORKS -->
+      <section class="section" id="qualification">
+        <h2>Qualification Frameworks</h2>
+        <p>Use one qualification framework consistently across the entire sales team — the specific framework matters less than universal adoption. Mixed frameworks produce inconsistent pipeline quality and unreliable forecasts.</p>
+
+        <div class="framework-card">
+          <div class="framework-header"><h3>MEDDIC — Enterprise/Mid-Market</h3></div>
+          <div class="framework-body">
+            <div class="framework-row"><div class="framework-key">Metrics</div><div class="framework-val">What is the quantified impact the customer expects from our solution? ROI must be defined in their terms, not ours.</div></div>
+            <div class="framework-row"><div class="framework-key">Economic Buyer</div><div class="framework-val">Who has budget authority? Have we met them? A deal without confirmed EB access is not qualified.</div></div>
+            <div class="framework-row"><div class="framework-key">Decision Criteria</div><div class="framework-val">What does the customer use to evaluate solutions? Technical criteria, commercial criteria, cultural criteria.</div></div>
+            <div class="framework-row"><div class="framework-key">Decision Process</div><div class="framework-val">What steps must happen before they can sign? Who needs to approve? What is the legal/procurement process?</div></div>
+            <div class="framework-row"><div class="framework-key">Identify Pain</div><div class="framework-val">What is the problem they are trying to solve? What is the cost of not solving it? Pain must be explicit, not assumed.</div></div>
+            <div class="framework-row"><div class="framework-key">Champion</div><div class="framework-val">Who is advocating for us internally? Are they willing to coach us? Have they influenced a purchase before?</div></div>
+          </div>
+        </div>
+
+        <div class="framework-card">
+          <div class="framework-header"><h3>BANT — SMB / High-Velocity</h3></div>
+          <div class="framework-body">
+            <div class="framework-row"><div class="framework-key">Budget</div><div class="framework-val">Does the prospect have or can they access budget? For SMB, this is often a proxy question: "Have you purchased software in this category before?"</div></div>
+            <div class="framework-row"><div class="framework-key">Authority</div><div class="framework-val">Is the contact the decision maker, or do they influence the decision maker? In SMB, founder/owner decisions are often one-person.</div></div>
+            <div class="framework-row"><div class="framework-key">Need</div><div class="framework-val">Is there a real, confirmed problem that our solution solves? Generic "pain" is not qualification — specific, named problems are.</div></div>
+            <div class="framework-row"><div class="framework-key">Timeline</div><div class="framework-val">When do they need a solution? No timeline = no urgency = not a real opportunity. "Sometime next year" is not a timeline.</div></div>
+          </div>
+        </div>
+
+        <div class="framework-card">
+          <div class="framework-header"><h3>SPICED — Customer Success &amp; Renewal</h3></div>
+          <div class="framework-body">
+            <div class="framework-row"><div class="framework-key">Situation</div><div class="framework-val">Current state of the customer — how are they using the product, what's their business context?</div></div>
+            <div class="framework-row"><div class="framework-key">Pain</div><div class="framework-val">What problems remain unsolved or have emerged since onboarding?</div></div>
+            <div class="framework-row"><div class="framework-key">Impact</div><div class="framework-val">What is the business impact of the unresolved pain? Quantify in their terms.</div></div>
+            <div class="framework-row"><div class="framework-key">Critical Event</div><div class="framework-val">Is there a specific business event driving urgency (board review, headcount change, product launch)?</div></div>
+            <div class="framework-row"><div class="framework-key">Decision</div><div class="framework-val">What would it take for them to renew, expand, or at-risk flag be resolved?</div></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- DECISION FRAMEWORKS -->
+      <section class="section" id="decision-frameworks">
+        <h2>RevOps Decision Frameworks</h2>
+        <p>The most common decisions RevOps leaders face — structured as decision frameworks rather than rules, because context always matters.</p>
+
+        <h3>When to Move to Salesforce (from HubSpot)</h3>
+        <div class="info-row">
+          <div class="info-label">Move if...</div>
+          <div class="info-value">You have complex territory management, multi-currency requirements, more than 15 AEs, or need deep integration with enterprise tools (SAP, Workday, NetSuite). Also move if HubSpot reporting cannot answer your board's questions without significant manual work.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Stay if...</div>
+          <div class="info-value">Your sales motion is relatively simple, your team is under 15 AEs, and your HubSpot data model is clean. Migration costs $100K–$400K in time and tooling at this stage — make sure the problem is real before starting.</div>
+        </div>
+
+        <h3>When to Hire Your First RevOps Person</h3>
+        <div class="info-row">
+          <div class="info-label">Hire at...</div>
+          <div class="info-value">$8–12M ARR with 8+ people in GTM roles (Sales + Marketing + CS). Before this, a fractional RevOps leader or an ops-minded GTM leader is more appropriate. After $15M without a dedicated RevOps hire, you are likely accumulating operational debt faster than you can repay it.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">First hire profile</div>
+          <div class="info-value">Not a Salesforce admin — a process designer who can build and enforce processes, set up reporting, and influence without authority. Technical enough to manage the CRM, strategic enough to run forecast reviews.</div>
+        </div>
+
+        <h3>When to Add a Forecasting Tool (Clari/Aviso)</h3>
+        <div class="info-row">
+          <div class="info-label">Add when...</div>
+          <div class="info-value">You have 12+ AEs, forecast accuracy is below 80% despite a structured process, and you have 12+ months of clean pipeline history in your CRM. At this point, the AI model has enough signal to outperform human intuition.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Don't add if...</div>
+          <div class="info-value">Your CRM data completeness is below 80%, your stage definitions have changed in the last 6 months, or you have fewer than 10 AEs. The tool will produce confident wrong answers on bad data.</div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- BENCHMARK CHEAT SHEET -->
+      <section class="section" id="benchmark-cheatsheet">
+        <h2>Benchmark Cheat Sheet</h2>
+        <p>The 20 numbers every RevOps leader should know without looking them up. All benchmarks are for B2B SaaS, $10M–$100M ARR, unless noted.</p>
+
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Metric</th><th>Below</th><th>Target</th><th>Elite</th></tr></thead>
+            <tbody>
+              <tr><td class="col-metric">Pipeline Coverage</td><td><span class="badge badge-bad">&lt;3×</span></td><td><span class="badge badge-good">3–5×</span></td><td><span class="badge badge-elite">5–6×</span></td></tr>
+              <tr><td class="col-metric">Forecast Accuracy</td><td><span class="badge badge-bad">&lt;75%</span></td><td><span class="badge badge-good">85–92%</span></td><td><span class="badge badge-elite">&gt;92%</span></td></tr>
+              <tr><td class="col-metric">NRR</td><td><span class="badge badge-bad">&lt;95%</span></td><td><span class="badge badge-good">110–120%</span></td><td><span class="badge badge-elite">&gt;125%</span></td></tr>
+              <tr><td class="col-metric">GRR</td><td><span class="badge badge-bad">&lt;80%</span></td><td><span class="badge badge-good">85–92%</span></td><td><span class="badge badge-elite">&gt;93%</span></td></tr>
+              <tr><td class="col-metric">Win Rate</td><td><span class="badge badge-bad">&lt;15%</span></td><td><span class="badge badge-good">20–30%</span></td><td><span class="badge badge-elite">&gt;35%</span></td></tr>
+              <tr><td class="col-metric">MQL → SQL</td><td><span class="badge badge-bad">&lt;8%</span></td><td><span class="badge badge-good">10–25%</span></td><td><span class="badge badge-elite">&gt;30%</span></td></tr>
+              <tr><td class="col-metric">CAC Payback</td><td><span class="badge badge-bad">&gt;24mo</span></td><td><span class="badge badge-good">12–18mo</span></td><td><span class="badge badge-elite">&lt;12mo</span></td></tr>
+              <tr><td class="col-metric">Magic Number</td><td><span class="badge badge-bad">&lt;0.5</span></td><td><span class="badge badge-good">0.75–1.5</span></td><td><span class="badge badge-elite">&gt;1.5</span></td></tr>
+              <tr><td class="col-metric">LTV:CAC</td><td><span class="badge badge-bad">&lt;3×</span></td><td><span class="badge badge-good">3–5×</span></td><td><span class="badge badge-elite">&gt;5×</span></td></tr>
+              <tr><td class="col-metric">Quota Attainment (% at quota)</td><td><span class="badge badge-bad">&lt;55%</span></td><td><span class="badge badge-good">68–80%</span></td><td><span class="badge badge-elite">&gt;80%</span></td></tr>
+              <tr><td class="col-metric">Logo Churn (annual)</td><td><span class="badge badge-bad">&gt;15%</span></td><td><span class="badge badge-good">5–10%</span></td><td><span class="badge badge-elite">&lt;5%</span></td></tr>
+              <tr><td class="col-metric">Lead Response Time</td><td><span class="badge badge-bad">&gt;8h</span></td><td><span class="badge badge-good">&lt;4h</span></td><td><span class="badge badge-elite">&lt;1h</span></td></tr>
+              <tr><td class="col-metric">AE Ramp (SMB/MM)</td><td><span class="badge badge-bad">&gt;6mo</span></td><td><span class="badge badge-good">3–4mo</span></td><td><span class="badge badge-elite">&lt;3mo</span></td></tr>
+              <tr><td class="col-metric">CRM Data Completeness</td><td><span class="badge badge-bad">&lt;70%</span></td><td><span class="badge badge-good">85–95%</span></td><td><span class="badge badge-elite">&gt;95%</span></td></tr>
+              <tr><td class="col-metric">Quota-to-OTE Ratio</td><td><span class="badge badge-bad">&lt;4×</span></td><td><span class="badge badge-good">4–6×</span></td><td><span class="badge badge-elite">6–8×</span></td></tr>
+              <tr><td class="col-metric">Revenue per FTE</td><td><span class="badge badge-bad">&lt;$100K</span></td><td><span class="badge badge-good">$150–$250K</span></td><td><span class="badge badge-elite">&gt;$300K</span></td></tr>
+              <tr><td class="col-metric">Time to Value (TTV)</td><td><span class="badge badge-bad">&gt;90 days</span></td><td><span class="badge badge-good">14–45 days</span></td><td><span class="badge badge-elite">&lt;14 days</span></td></tr>
+              <tr><td class="col-metric">Rule of 40</td><td><span class="badge badge-bad">&lt;20</span></td><td><span class="badge badge-good">40+</span></td><td><span class="badge badge-elite">60+</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- RED FLAGS -->
+      <section class="section" id="red-flags">
+        <h2>RevOps Red Flags</h2>
+        <p>These are the symptoms of a broken revenue engine. Each one has a common root cause and a known intervention. None of them resolve on their own.</p>
+
+        <div class="callout callout-danger">
+          <div class="label callout-label">Red Flag</div>
+          <p><strong>Two people quote different pipeline numbers in the same meeting.</strong> Root cause: no single source of truth. Fix: RevOps defines and enforces the one pipeline report that all of leadership uses. All other reports are retired.</p>
+        </div>
+        <div class="callout callout-danger">
+          <div class="label callout-label">Red Flag</div>
+          <p><strong>Forecast accuracy below 75% for two consecutive quarters.</strong> Root cause: usually close date discipline, stage definition inconsistency, or reps inflating commit. Fix: deal inspection process with mandatory close date justification and stage exit criteria enforcement.</p>
+        </div>
+        <div class="callout callout-danger">
+          <div class="label callout-label">Red Flag</div>
+          <p><strong>More than 40% of reps missing quota.</strong> Root cause: almost never rep performance. Usually quota methodology (top-down, not bottoms-up), territory imbalance, or ramp model built on optimistic assumptions. Fix: bottoms-up capacity model, territory audit, ramp analysis by hire cohort.</p>
+        </div>
+        <div class="callout callout-danger">
+          <div class="label callout-label">Red Flag</div>
+          <p><strong>NRR declining for three consecutive quarters.</strong> Root cause: product-fit churn, onboarding quality, CS capacity overload, or competitive pressure. Fix: churn root cause analysis (not just churn volume, but churn reason by cohort). The intervention depends entirely on the root cause.</p>
+        </div>
+        <div class="callout callout-warning">
+          <div class="label callout-label">Warning</div>
+          <p><strong>Pipeline coverage above 7× with a win rate below 20%.</strong> Signal: qualification is broken. Deals are entering pipeline that should never have been opened. Fix: tighten SQL criteria, require stage-entry criteria to be confirmed in CRM before opportunity is created.</p>
+        </div>
+        <div class="callout callout-warning">
+          <div class="label callout-label">Warning</div>
+          <p><strong>Magic Number below 0.5 for two consecutive quarters.</strong> Signal: GTM efficiency is degrading — you are spending more to generate less growth. Fix: CAC by channel analysis. Pause lowest-performing channels. Do not add headcount until efficiency recovers above 0.75.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">ROS</div>
+          <div class="logo-text-wrap">
+            <div class="logo-name">RevOps OS</div>
+            <div class="logo-tagline">Revenue Operating System</div>
+          </div>
+        </div>
+        <p class="footer-desc">The definitive operating playbook for RevOps leaders at SMB tech companies scaling from $10M to $100M ARR.</p>
+        <p class="footer-author">Curated by <a href="about.html">Ittay Yaffe</a> &middot; Global RevOps Specialist</p>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#glossary">Full Glossary</a>
+        <a href="#acronyms">Acronym Reference</a>
+        <a href="#qualification">Qualification Frameworks</a>
+        <a href="#benchmark-cheatsheet">Benchmark Cheat Sheet</a>
+        <a href="#red-flags">RevOps Red Flags</a>
+      </div>
+      <div class="footer-col">
+        <h4>Playbook</h4>
+        <a href="playbook.html">RevOps Playbook</a>
+        <a href="metrics.html">Metrics</a>
+        <a href="reporting.html">Reporting</a>
+        <a href="planning.html">Planning</a>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <a href="stack.html">Tools &amp; Stack</a>
+        <a href="ai.html">AI in RevOps</a>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 RevOps OS · Curated by Ittay Yaffe · Global RevOps Specialist</span>
+      <span><a href="mailto:ittayyaffe@gmail.com">ittayyaffe@gmail.com</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reporting &amp; Templates — RevOps OS</title>
+<meta name="description" content="RevOps reporting templates: daily update, weekly pipeline review, MBR, QBR, and board reporting structures for SMB tech companies.">
+<meta property="og:title" content="Reporting & Templates — RevOps OS">
+<meta property="og:description" content="Ready-to-use reporting templates: weekly pipeline review, MBR, QBR, and board reporting for RevOps leaders.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">ROS</div>
+      <div class="logo-text-wrap">
+        <div class="logo-name">RevOps OS</div>
+        <div class="logo-tagline">Revenue Operating System</div>
+      </div>
+    </a>
+    <nav class="nav-primary">
+      <a href="index.html">Home</a>
+      <a href="playbook.html">RevOps Playbook</a>
+      <a href="metrics.html">Metrics &amp; Benchmarks</a>
+      <a href="stack.html">Tools &amp; Stack</a>
+      <a href="reporting.html" class="active">Reporting</a>
+      <a href="planning.html">Planning</a>
+      <a href="ai.html">AI in RevOps</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">☾</button>
+      <button class="icon-btn" data-search aria-label="Search (⌘K)">⌕</button>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="metrics.html" class="btn btn-outline">Benchmarks</a>
+      <a href="planning.html" class="btn btn-primary">Planning →</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-wrap">
+  <aside class="sidebar">
+    <div class="sb-group">
+      <div class="sb-group-label">Daily &amp; Weekly</div>
+      <nav>
+        <a href="#daily" class="sb-link active"><span class="dot"></span>Daily Executive Update</a>
+        <a href="#weekly-pipeline" class="sb-link"><span class="dot"></span>Weekly Pipeline Review</a>
+        <a href="#weekly-forecast" class="sb-link"><span class="dot"></span>Weekly Forecast Call</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Monthly</div>
+      <nav>
+        <a href="#mbr" class="sb-link"><span class="dot"></span>Monthly Business Review</a>
+        <a href="#mbr-structure" class="sb-link"><span class="dot"></span>MBR Structure &amp; Agenda</a>
+        <a href="#mbr-metrics" class="sb-link"><span class="dot"></span>MBR Metrics Checklist</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Quarterly</div>
+      <nav>
+        <a href="#qbr" class="sb-link"><span class="dot"></span>QBR Overview</a>
+        <a href="#qbr-structure" class="sb-link"><span class="dot"></span>QBR Structure &amp; Agenda</a>
+        <a href="#qbr-metrics" class="sb-link"><span class="dot"></span>QBR Metrics Package</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Executive &amp; Board</div>
+      <nav>
+        <a href="#board" class="sb-link"><span class="dot"></span>Board Reporting</a>
+        <a href="#cfo-package" class="sb-link"><span class="dot"></span>CFO Package</a>
+        <a href="#investor-metrics" class="sb-link"><span class="dot"></span>Investor Metrics</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Reporting Principles</div>
+      <nav>
+        <a href="#principles" class="sb-link"><span class="dot"></span>What Makes Reporting Good</a>
+        <a href="#common-errors" class="sb-link"><span class="dot"></span>Common Reporting Errors</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="pg-header">
+        <div class="label">Reporting &amp; Templates</div>
+        <h1>Every report, every cadence, every template</h1>
+        <p class="lead">Reporting is not about creating decks — it is about driving decisions. Every report here is structured to answer a specific question, surface a specific risk, and produce a specific action. If it doesn't do all three, it shouldn't exist.</p>
+      </div>
+
+      <div class="callout callout-danger">
+        <div class="label callout-label">The Biggest Reporting Mistake</div>
+        <p>Most RevOps dashboards exist to <strong>explain failure after it happens</strong>, not to prevent it. If your weekly pipeline review is surfacing deals that are already lost, your review cadence is too slow. Real-time CRM hygiene alerts, not weekly reports, are what prevent misses.</p>
+      </div>
+
+      <!-- DAILY -->
+      <section class="section" id="daily">
+        <h2>Daily Executive Update</h2>
+        <p>The daily update is automated — not a meeting. It is a digest delivered by 8:00 AM to sales leadership showing the state of the revenue engine as of the previous close of business.</p>
+
+        <h3>What It Contains</h3>
+        <div class="info-row">
+          <div class="info-label">Yesterday's closes</div>
+          <div class="info-value">New Closed Won deals with ACV, rep name, segment, and deal summary. Running total vs. quarter target.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Stage movements</div>
+          <div class="info-value">All deals that advanced or regressed stage in the last 24 hours. Regressions require manager acknowledgment.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">New pipeline created</div>
+          <div class="info-value">New opportunities opened. Running total vs. weekly pipeline creation target.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Hygiene flags</div>
+          <div class="info-value">Deals with no activity in 7+ days, missing required fields, or close dates in the past. Auto-assigned to AE and manager for resolution within 24 hours.</div>
+        </div>
+
+        <div class="callout callout-insight">
+          <div class="label callout-label">How to build this</div>
+          <p>Set up automated reports in your CRM (HubSpot workflows or Salesforce scheduled reports) to send this digest via email and Slack every morning. No human should be assembling this. If it takes more than 30 minutes/week to maintain, the data model is broken.</p>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- WEEKLY -->
+      <section class="section" id="weekly-pipeline">
+        <h2>Weekly Pipeline Review</h2>
+        <p>The weekly pipeline review is the most important recurring meeting in the revenue org. It is not a status update — it is a decision-making session. Managers who use it for updates have a different problem than managers who use it for decisions.</p>
+
+        <h3>Meeting Specs</h3>
+        <div class="info-row">
+          <div class="info-label">Duration</div>
+          <div class="info-value">60 minutes. No exceptions — if it runs over, the data wasn't prepared or the meeting is being used for coaching (which is a different meeting).</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Attendees</div>
+          <div class="info-value">CRO / VP Sales, Sales Managers, RevOps. AEs are not in the room — this is a management operating meeting, not a rep performance review.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Pre-work (required)</div>
+          <div class="info-value">Each manager submits forecast call (Conservative / Base / Optimistic) by Monday noon. RevOps publishes pipeline summary dashboard by Monday EOD. No pre-work = rescheduled meeting.</div>
+        </div>
+
+        <h3>Agenda</h3>
+        <div class="cadence-list">
+          <div class="cadence-item">
+            <span class="cadence-tag">10 min</span>
+            <div class="cadence-body">
+              <h4>Coverage Check</h4>
+              <p>Pipeline coverage by segment vs. target. Red (below 3×), amber (3–3.5×), green (3.5×+). Any segment below 3× triggers an immediate pipeline creation plan from that manager by EOD.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">20 min</span>
+            <div class="cadence-body">
+              <h4>Deal Inspection — Advancing</h4>
+              <p>Top 5 deals most likely to close this quarter. For each: current stage, economic buyer status, next step, close confidence (1–3). Any deal without a named EB and a next step is not a real deal.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">15 min</span>
+            <div class="cadence-body">
+              <h4>Deal Inspection — At Risk</h4>
+              <p>Top 3–5 deals that were in forecast but are now showing risk signals (no activity, stage regression, close date pushed). For each: what changed, mitigation plan, owner, deadline for update.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">15 min</span>
+            <div class="cadence-body">
+              <h4>Forecast Update</h4>
+              <p>Each manager presents their three scenarios with any changes from last week. RevOps consolidates into aggregate forecast. Delta from plan is stated explicitly — not softened.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout callout-warning">
+          <div class="label callout-label">What to Avoid</div>
+          <p>Going deal-by-deal through all open pipeline. This turns a 60-minute decision meeting into a 3-hour status update and leaves no time for actual decisions. Review only the deals that are either advancing the quarter or threatening it.</p>
+        </div>
+      </section>
+
+      <section class="section" id="weekly-forecast">
+        <h2>Weekly Forecast Call</h2>
+
+        <h3>Meeting Specs</h3>
+        <div class="info-row">
+          <div class="info-label">Duration</div>
+          <div class="info-value">30 minutes. Tight agenda. No new analysis in the room — all data prepared in advance.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Attendees</div>
+          <div class="info-value">CEO, CRO, CFO, RevOps. This meeting produces the single version of the truth on forecast — no other source.</div>
+        </div>
+
+        <div class="cadence-list">
+          <div class="cadence-item">
+            <span class="cadence-tag">10 min</span>
+            <div class="cadence-body">
+              <h4>Three-Scenario Update</h4>
+              <p>RevOps presents Conservative / Base / Optimistic with changes from last week and reason for any material changes. Stated as a number, not a range.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">10 min</span>
+            <div class="cadence-body">
+              <h4>Risk Register</h4>
+              <p>Top 3 risks to Base case. For each: probability, potential impact on ARR, mitigation action and owner. No risks discussed that are not on the register — surprises after the meeting are a process failure.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">10 min</span>
+            <div class="cadence-body">
+              <h4>Decisions Required</h4>
+              <p>Any decisions that leadership must make this week to protect the quarter. Discount approvals, headcount reallocations, deal escalations. Decisions made in the room, not after it.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- MBR -->
+      <section class="section" id="mbr">
+        <h2>Monthly Business Review (MBR)</h2>
+        <p>The MBR is the primary monthly operating event for GTM leadership. Its purpose is to synthesize performance across Sales, Marketing, and CS into a single picture, identify systemic issues, and make GTM decisions for the coming month.</p>
+        <p>An MBR that produces no decisions has no value. If every MBR ends with "let's continue to monitor," the meeting format or the data presented is wrong.</p>
+      </section>
+
+      <section class="section" id="mbr-structure">
+        <h2>MBR Structure &amp; Agenda</h2>
+
+        <div class="info-row">
+          <div class="info-label">Duration</div>
+          <div class="info-value">90 minutes. Sent to attendees 48 hours in advance with full data package. No cold data in the room.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Attendees</div>
+          <div class="info-value">CEO (optional), CRO, CMO, VP CS, CFO, RevOps. Department heads only — this is a leadership operating meeting.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Owner</div>
+          <div class="info-value">RevOps prepares the data package and facilitates. CRO opens with performance summary. Each function head presents their section.</div>
+        </div>
+
+        <div class="cadence-list">
+          <div class="cadence-item">
+            <span class="cadence-tag">20 min</span>
+            <div class="cadence-body">
+              <h4>Revenue Performance vs. Plan</h4>
+              <p>ARR closed vs. plan for the month, quarter-to-date vs. quarterly target. New logo count, expansion ARR, churn ARR. Any variance &gt;10% explained with root cause — not context.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">20 min</span>
+            <div class="cadence-body">
+              <h4>Funnel Health</h4>
+              <p>MQL volume vs. target, MQL → SQL conversion, SQL → Opportunity, win rate — all vs. prior period and vs. benchmark. Which stage is the bottleneck? What is the intervention?</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">15 min</span>
+            <div class="cadence-body">
+              <h4>Pipeline Health</h4>
+              <p>Coverage for next 60 and 90 days. Stage health. Any structural coverage gap triggers a sourcing plan before the MBR ends — not a follow-up meeting.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">15 min</span>
+            <div class="cadence-body">
+              <h4>Customer Health: Retention &amp; Expansion</h4>
+              <p>NRR trend, at-risk accounts by ARR value, expansion pipeline health, churn by reason. Any churn above $50K in the coming 90 days should have a named owner and a recovery plan.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">20 min</span>
+            <div class="cadence-body">
+              <h4>Decisions &amp; Actions</h4>
+              <p>Structured as: Decision needed → Options → Decision made → Owner → Deadline. Written in the meeting notes in real time. Distributed within 24 hours. No decision without an owner and a deadline.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="mbr-metrics">
+        <h2>MBR Metrics Checklist</h2>
+        <p>Every MBR data package should contain these metrics. Missing metrics must be explained — "we don't track that yet" is a valid answer that triggers a tracking initiative, not an apology.</p>
+
+        <div class="three-col">
+          <div class="card">
+            <h3>Revenue</h3>
+            <ul style="list-style:disc;padding-left:1.2rem;margin-top:0.75rem">
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">ARR closed vs. plan</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">New logo ARR</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">Expansion ARR</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">Churn ARR</li>
+              <li style="color:var(--ink-3);font-size:0.85rem">Net MRR change</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Funnel</h3>
+            <ul style="list-style:disc;padding-left:1.2rem;margin-top:0.75rem">
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">MQL volume vs. target</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">MQL → SQL rate</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">Win rate</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">Average sales cycle</li>
+              <li style="color:var(--ink-3);font-size:0.85rem">Pipeline velocity</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Retention</h3>
+            <ul style="list-style:disc;padding-left:1.2rem;margin-top:0.75rem">
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">NRR (trailing 12mo)</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">GRR</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">At-risk ARR (90 days)</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">Expansion pipeline</li>
+              <li style="color:var(--ink-3);font-size:0.85rem">Logo churn count</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- QBR -->
+      <section class="section" id="qbr">
+        <h2>Quarterly Business Review (QBR)</h2>
+        <p>The QBR is the most important cadence event of the quarter. It is simultaneously a backward-looking performance review and a forward-looking operating plan. Companies that run strong QBRs consistently outperform those that don't — not because of the meeting itself, but because of the preparation discipline it forces.</p>
+
+        <div class="callout callout-insight">
+          <div class="label callout-label">What separates a great QBR from a bad one</div>
+          <p>A bad QBR is a slide deck of last quarter's metrics with no clear owner of failures and no binding commitments for next quarter. A great QBR produces three things: <strong>a clear diagnosis of what drove performance (not what happened)</strong>, specific commitments from each GTM leader, and a validated operating plan for Q+1.</p>
+        </div>
+      </section>
+
+      <section class="section" id="qbr-structure">
+        <h2>QBR Structure &amp; Agenda</h2>
+
+        <div class="info-row">
+          <div class="info-label">Duration</div>
+          <div class="info-value">Half-day (4 hours) for full GTM QBR. Two hours minimum for department-level QBRs. Pre-reading distributed one week in advance.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Attendees</div>
+          <div class="info-value">Board observer (optional), CEO, CRO, CMO, VP CS, CFO, RevOps, Sales managers. External partners (key customers, advisors) optional for select portions.</div>
+        </div>
+
+        <div class="cadence-list">
+          <div class="cadence-item">
+            <span class="cadence-tag">30 min</span>
+            <div class="cadence-body">
+              <h4>Executive Summary</h4>
+              <p>One-page summary: Q performance vs. plan, three things that worked, three things that failed, and the single biggest learning. Every attendee reads it before walking in. No presenting — only discussion and clarification.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">45 min</span>
+            <div class="cadence-body">
+              <h4>Revenue Performance Review</h4>
+              <p>ARR vs. plan with waterfall analysis (why did we hit/miss?). Segment breakdown. Win/loss analysis — which segments and use cases drove wins? Where were losses and why? No narrative without data.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">30 min</span>
+            <div class="cadence-body">
+              <h4>GTM Health Check</h4>
+              <p>Full funnel metrics vs. Q-1 and vs. benchmark. Sales cycle trend. Coverage going into Q+1. Rep productivity — quota attainment distribution, ramp cohort performance.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">30 min</span>
+            <div class="cadence-body">
+              <h4>Customer Health</h4>
+              <p>NRR and GRR trend. Top churn analysis — what's the pattern? Expansion performance. At-risk accounts in Q+1. CS capacity vs. book of business.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">45 min</span>
+            <div class="cadence-body">
+              <h4>Q+1 Operating Plan</h4>
+              <p>Quarterly targets, coverage plan (how we'll get to 3–5× pipeline), key initiatives with owners, headcount plan. Each initiative has a hypothesis: "If we do X, we expect Y." Decisions on resource allocation made in the room.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">20 min</span>
+            <div class="cadence-body">
+              <h4>Commitments &amp; Close</h4>
+              <p>Each leader states their three commitments for Q+1, measured by a specific metric. Written, distributed, and reviewed at the next QBR. This is the accountability mechanism.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="qbr-metrics">
+        <h2>QBR Metrics Package</h2>
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Section</th><th>Metric</th><th>Comparison</th></tr></thead>
+            <tbody>
+              <tr><td class="col-metric" rowspan="4">Revenue</td><td>ARR closed vs. plan</td><td>vs. Q target, vs. Q-1, vs. Q-4</td></tr>
+              <tr><td>New logo ARR + count</td><td>vs. target, vs. Q-1</td></tr>
+              <tr><td>Expansion ARR</td><td>vs. target, % of total new ARR</td></tr>
+              <tr><td>Churn ARR + logo churn</td><td>vs. Q-1, trailing 4Q trend</td></tr>
+              <tr><td class="col-metric" rowspan="4">GTM Efficiency</td><td>Win rate by segment</td><td>vs. benchmark, vs. Q-1</td></tr>
+              <tr><td>Average sales cycle</td><td>vs. Q-1, by segment</td></tr>
+              <tr><td>CAC by channel</td><td>vs. target, vs. Q-1</td></tr>
+              <tr><td>Pipeline velocity</td><td>vs. Q-1, trend over 4Q</td></tr>
+              <tr><td class="col-metric" rowspan="3">Retention</td><td>NRR (trailing 12 months)</td><td>vs. target (110%), trend</td></tr>
+              <tr><td>GRR</td><td>vs. target (85%), trend</td></tr>
+              <tr><td>Health score distribution</td><td>% red / amber / green by ARR</td></tr>
+              <tr><td class="col-metric" rowspan="3">Capacity</td><td>% reps at quota</td><td>vs. target (70%), by manager</td></tr>
+              <tr><td>Ramp cohort performance</td><td>By hire quarter, vs. expected</td></tr>
+              <tr><td>Forecast accuracy</td><td>vs. target (85%), by segment</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- BOARD REPORTING -->
+      <section class="section" id="board">
+        <h2>Board Reporting</h2>
+        <p>Board reporting is the highest-stakes communication in a company. The goal is to give the board the information they need to govern effectively — not to tell a good story. Boards that receive selectively positive reporting cannot govern. Boards that receive complete, contextualized data can.</p>
+
+        <h3>What Belongs in Every Board Deck</h3>
+        <div class="info-row">
+          <div class="info-label">ARR Waterfall</div>
+          <div class="info-value">Beginning ARR + New + Expansion – Contraction – Churn = Ending ARR. This is non-negotiable. Every board member should see this every quarter without asking.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Rule of 40</div>
+          <div class="info-value">ARR growth rate + FCF margin. Contextualize vs. public SaaS comps and vs. your own prior quarters. Trend matters more than absolute number at this stage.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">NRR &amp; GRR</div>
+          <div class="info-value">Trailing 12-month. Any quarter-over-quarter decline in NRR should be explained with root cause and mitigation plan.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Forward Coverage</div>
+          <div class="info-value">Pipeline coverage for next quarter vs. the 3× minimum threshold. If below 3×, the board will ask — have the plan ready before they do.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Magic Number</div>
+          <div class="info-value">GTM efficiency trend. Boards at growth-stage companies increasingly prioritize this over pure growth metrics. Show the trend, not just the point-in-time.</div>
+        </div>
+
+        <div class="callout callout-insight">
+          <div class="label callout-label">Principle</div>
+          <p>The best board decks have one slide per topic, not ten. If a metric requires three slides to explain, the metric or the explanation is too complex. RevOps' job is to make complexity legible — not to demonstrate it.</p>
+        </div>
+      </section>
+
+      <section class="section" id="cfo-package">
+        <h2>CFO Package</h2>
+        <p>The CFO package is a monthly revenue operations report delivered to Finance for financial planning, variance analysis, and investor reporting. It must tie revenue metrics to financial outcomes with precision.</p>
+
+        <div class="info-row">
+          <div class="info-label">Revenue recognition</div>
+          <div class="info-value">Bookings (TCV) → ARR → MRR → Revenue recognized (GAAP). These are four different numbers. All four must be visible and reconcilable.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Billings</div>
+          <div class="info-value">Cash collected vs. deferred revenue movement. Particularly important for annual upfront contracts — billings can significantly lead or lag revenue.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Cohort analysis</div>
+          <div class="info-value">Revenue by customer cohort (by quarter of first purchase). This shows the compounding effect of retention on total revenue — or the erosion of it.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">ARR bridge</div>
+          <div class="info-value">Monthly ARR movement with variance to plan. Any variance &gt;5% requires written explanation tied to the specific deals or cohort behavior that drove it.</div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- PRINCIPLES -->
+      <section class="section" id="principles">
+        <h2>What Makes Reporting Good</h2>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-body">
+              <h4>Every report answers a specific question</h4>
+              <p>Before building any report, write the question it answers. "What is our pipeline health?" is not specific enough. "Are we on track to close $X in Q3, and if not, what is the gap and where is it?" is specific enough.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-body">
+              <h4>Data without context is noise</h4>
+              <p>Every metric needs a benchmark (internal or external), a target, and a trend. "Win rate is 24%" tells you nothing. "Win rate is 24%, down from 28% last quarter, vs. a 25% target" tells you whether to act.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-body">
+              <h4>One source of truth, no exceptions</h4>
+              <p>If two teams quote different pipeline numbers in the same meeting, you don't have a data problem — you have a governance problem. RevOps must own and enforce the single source of truth for every revenue metric.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <div class="step-body">
+              <h4>Reports should drive action, not consumption</h4>
+              <p>If a report is read and then filed, it failed. Every report should have a decision or action associated with it. If no action is possible from the data, the report shouldn't exist.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="common-errors">
+        <h2>Common Reporting Errors</h2>
+        <div class="info-row">
+          <div class="info-label">Reporting bookings as revenue</div>
+          <div class="info-value">Bookings (TCV or ACV) and GAAP revenue are different numbers. Conflating them misleads finance and investors. Always state which number you are reporting.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Average metrics hiding distributions</div>
+          <div class="info-value">Average win rate of 25% across a team of 20 reps could mean all reps are at 25%, or 5 reps are at 50% and 15 are at 15%. Always show the distribution, not just the average.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Trailing metrics presented as forward indicators</div>
+          <div class="info-value">Q-1 revenue tells you what happened. Pipeline coverage and pipeline velocity tell you what will happen. Leading indicators must be given equal or greater prominence than trailing ones.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">No comparison to benchmark or target</div>
+          <div class="info-value">A metric without a target or benchmark has no meaning. Every number in a management report should come with context: vs. target, vs. prior period, and vs. external benchmark.</div>
+        </div>
+        <div class="snapshot">
+          <div class="snapshot-lbl">Before / After — $40M ARR B2B SaaS</div>
+          <p><strong>Before:</strong> Management reports showed averages only — average win rate, average deal size, average time-to-close. Board asked why Q3 revenue missed by 18%. The answer had been visible for months: five reps were winning at 40%, fifteen at 12%. The average masked the crisis. <strong>After:</strong> RevOps introduced distribution charts and rep-level breakdowns alongside all aggregated metrics. Within two quarters, bottom-quartile reps received targeted coaching, win rate distribution compressed, and forecast accuracy improved from 71% to 88%.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">ROS</div>
+          <div class="logo-text-wrap">
+            <div class="logo-name">RevOps OS</div>
+            <div class="logo-tagline">Revenue Operating System</div>
+          </div>
+        </div>
+        <p class="footer-desc">The definitive operating playbook for RevOps leaders at SMB tech companies scaling from $10M to $100M ARR.</p>
+        <p class="footer-author">Curated by <a href="about.html">Ittay Yaffe</a> &middot; Global RevOps Specialist</p>
+      </div>
+      <div class="footer-col">
+        <h4>Reporting</h4>
+        <a href="#daily">Daily Update</a>
+        <a href="#weekly-pipeline">Weekly Pipeline</a>
+        <a href="#mbr">MBR</a>
+        <a href="#qbr">QBR</a>
+        <a href="#board">Board Reporting</a>
+      </div>
+      <div class="footer-col">
+        <h4>Also In</h4>
+        <a href="playbook.html">RevOps Playbook</a>
+        <a href="metrics.html">Metrics</a>
+        <a href="planning.html">Planning</a>
+        <a href="stack.html">Tools &amp; Stack</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="ai.html">AI in RevOps</a>
+        <a href="resources.html">Glossary</a>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 RevOps OS · Built for SMB Tech Revenue Leaders</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

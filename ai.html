@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI in RevOps — RevOps OS</title>
+<meta name="description" content="How AI is changing Revenue Operations: use cases, tools, automation examples, and where AI replaces manual ops in SMB tech companies.">
+<meta property="og:title" content="AI in RevOps — RevOps OS">
+<meta property="og:description" content="Where AI wins in Revenue Operations: forecasting, pipeline intelligence, conversation analysis, and automation for SMB tech.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">ROS</div>
+      <div class="logo-text-wrap">
+        <div class="logo-name">RevOps OS</div>
+        <div class="logo-tagline">Revenue Operating System</div>
+      </div>
+    </a>
+    <nav class="nav-primary">
+      <a href="index.html">Home</a>
+      <a href="playbook.html">RevOps Playbook</a>
+      <a href="metrics.html">Metrics &amp; Benchmarks</a>
+      <a href="stack.html">Tools &amp; Stack</a>
+      <a href="reporting.html">Reporting</a>
+      <a href="planning.html">Planning</a>
+      <a href="ai.html" class="active">AI in RevOps</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">☾</button>
+      <button class="icon-btn" data-search aria-label="Search (⌘K)">⌕</button>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="stack.html" class="btn btn-outline">Full Stack</a>
+      <a href="resources.html" class="btn btn-primary">Resources →</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-wrap">
+  <aside class="sidebar">
+    <div class="sb-group">
+      <div class="sb-group-label">Foundations</div>
+      <nav>
+        <a href="#framing" class="sb-link active"><span class="dot"></span>How to Think About AI</a>
+        <a href="#where-ai-wins" class="sb-link"><span class="dot"></span>Where AI Wins</a>
+        <a href="#where-ai-fails" class="sb-link"><span class="dot"></span>Where AI Fails</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Use Cases</div>
+      <nav>
+        <a href="#forecasting-ai" class="sb-link"><span class="dot"></span>AI Forecasting</a>
+        <a href="#pipeline-intelligence" class="sb-link"><span class="dot"></span>Pipeline Intelligence</a>
+        <a href="#call-intelligence" class="sb-link"><span class="dot"></span>Conversation Intelligence</a>
+        <a href="#data-hygiene" class="sb-link"><span class="dot"></span>Automated Data Hygiene</a>
+        <a href="#lead-scoring" class="sb-link"><span class="dot"></span>Lead &amp; Account Scoring</a>
+        <a href="#content-automation" class="sb-link"><span class="dot"></span>Sales Content &amp; Outreach</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">AI Stack</div>
+      <nav>
+        <a href="#ai-stack" class="sb-link"><span class="dot"></span>AI Tool Landscape</a>
+        <a href="#build-vs-buy" class="sb-link"><span class="dot"></span>Build vs. Buy</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Automation</div>
+      <nav>
+        <a href="#automation-map" class="sb-link"><span class="dot"></span>What to Automate First</a>
+        <a href="#replaces-manual" class="sb-link"><span class="dot"></span>AI Replacing Manual Ops</a>
+        <a href="#implementation" class="sb-link"><span class="dot"></span>Implementation Approach</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="pg-header">
+        <div class="label">AI in RevOps</div>
+        <h1>AI is not a RevOps strategy. Process is.</h1>
+        <p class="lead">AI amplifies what exists. If your process is broken, AI will surface broken data faster. If your CRM hygiene is poor, AI forecasting will produce confident wrong answers. Fix the foundation first. Then add AI.</p>
+      </div>
+
+      <!-- FRAMING -->
+      <section class="section" id="framing">
+        <h2>How to Think About AI in RevOps</h2>
+        <p>AI in RevOps is not a category of tools — it is a capability layer that sits on top of existing processes and data. The value of AI is proportional to the quality of the data and process underneath it.</p>
+
+        <div class="callout callout-danger">
+          <div class="label callout-label">The Most Common AI Mistake in RevOps</div>
+          <p>Deploying AI forecasting on top of a CRM with &lt;70% data completeness. The model will produce precise numbers with no basis in reality. <strong>Garbage in, confident garbage out.</strong> AI requires higher data quality standards than manual processes — not lower ones.</p>
+        </div>
+
+        <h3>The AI Readiness Checklist</h3>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-body">
+              <h4>CRM data completeness &gt;85%</h4>
+              <p>Required fields filled on 85%+ of active opportunities. If this number is lower, prioritize enforcement before any AI tooling.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-body">
+              <h4>Consistent stage definitions in use for 6+ months</h4>
+              <p>AI models trained on inconsistently defined stages produce unreliable predictions. The model needs clean historical signal.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-body">
+              <h4>At least 12 months of pipeline and close data</h4>
+              <p>AI models need enough history to learn patterns. Below 12 months, statistical significance is low and the model will overfit to outliers.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <div class="step-body">
+              <h4>A human review process for AI outputs</h4>
+              <p>AI should inform human judgment, not replace it. Build a weekly process where AI deal scores and forecasts are reviewed and challenged — not just accepted.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="where-ai-wins">
+        <h2>Where AI Wins in RevOps</h2>
+
+        <div class="card-grid">
+          <div class="card">
+            <div class="card-icon">🔍</div>
+            <h3>Pattern Recognition at Scale</h3>
+            <p>AI can analyze thousands of deals simultaneously to identify which early-stage signals (talk time, stakeholder count, stage velocity) correlate with Closed Won. No human analyst can do this at the same speed or scale.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">⚡</div>
+            <h3>Real-Time Data Enrichment</h3>
+            <p>AI tools can enrich CRM records with firmographic data, intent signals, and contact information automatically — keeping data fresh without manual research by reps or RevOps.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📞</div>
+            <h3>Call Analysis</h3>
+            <p>Conversation intelligence tools analyze every call for competitive mentions, next steps committed, sentiment, talk-to-listen ratio, and risk signals. One tool doing the work of a full-time QA analyst.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🤖</div>
+            <h3>Repetitive Automation</h3>
+            <p>Routing, field auto-population, follow-up reminders, hygiene alerts, SLA monitoring. Everything that is rule-based and high-volume should be automated. RevOps should design the rules, not execute them.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📊</div>
+            <h3>Probabilistic Forecasting</h3>
+            <p>AI models trained on historical close patterns can produce pipeline probability scores that outperform rep intuition within 2–3 quarters of deployment — especially for at-risk deal identification.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">✍️</div>
+            <h3>Personalized Outreach at Scale</h3>
+            <p>AI drafts personalized outbound emails using firmographic and behavioral data. Reps review and send. Output volume increases 3–5× with quality maintained. Works best for second and third touches.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="where-ai-fails">
+        <h2>Where AI Fails in RevOps</h2>
+        <div class="info-row">
+          <div class="info-label">Judgment calls</div>
+          <div class="info-value">Deal strategy, escalation decisions, comp plan design, territory judgment calls. AI can surface the data; only humans can weigh it in context. Do not use AI recommendations as a substitute for manager deal coaching.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Relationship signals</div>
+          <div class="info-value">The champion left the company. The CRO and your VP Sales went to college together. The deal has political complexity invisible to the CRM. AI cannot read these signals — experienced reps and managers can.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Novel situations</div>
+          <div class="info-value">AI models are trained on historical patterns. When market conditions change rapidly (a recession, a category disruption, a new competitor), models trained on prior behavior produce confidently wrong predictions.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Sparse data environments</div>
+          <div class="info-value">If you have fewer than 200 closed opportunities in your CRM history, AI deal scoring models have insufficient signal. At this stage, structured human inspection is more reliable than ML models.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Building culture and trust</div>
+          <div class="info-value">A rep who doesn't trust an AI deal score won't use it. Adoption requires transparency (show why the score changed) and calibration (show when the model was right). Technology without adoption has zero ROI.</div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- USE CASES -->
+      <section class="section" id="forecasting-ai">
+        <h2>AI-Assisted Forecasting</h2>
+        <p>AI forecasting models analyze deal activity, stage velocity, rep historical accuracy, and comparable past deals to produce a probability-weighted forecast that supplements (not replaces) rep commit.</p>
+
+        <h3>How It Works</h3>
+        <div class="info-row">
+          <div class="info-label">Input signals</div>
+          <div class="info-value">Days in stage, number of contacts engaged, email reply rate, call frequency, economic buyer engagement, contract sent date, champion job change detection, competitive mentions in calls.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Model output</div>
+          <div class="info-value">Deal-level close probability (0–100%), flag for deals at higher-than-expected risk, aggregated quarter forecast with confidence interval.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Human layer</div>
+          <div class="info-value">Managers review AI flags in weekly pipeline call. Reps explain deals where their commit differs from AI probability by &gt;20pp. RevOps tracks model vs. actual accuracy monthly to continuously validate.</div>
+        </div>
+
+        <div class="callout callout-insight">
+          <div class="label callout-label">Expected Impact</div>
+          <p>Companies deploying AI-assisted forecasting (Clari, Aviso) typically see forecast accuracy improve from 75–80% to 85–92% within two to three quarters. The primary mechanism is not better math — it is earlier identification of at-risk deals that allows time for intervention.</p>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="pipeline-intelligence">
+        <h2>Pipeline Intelligence</h2>
+        <p>Pipeline intelligence is the real-time monitoring of deal health across all open opportunities. AI flags deals that are deteriorating before they appear in a weekly report — enabling intervention while there is still time.</p>
+
+        <h3>Key AI-Detected Risk Signals</h3>
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Signal</th><th>What It Means</th><th>Recommended Action</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">No activity &gt;10 days</td>
+                <td>Deal may be ghosting or lost momentum</td>
+                <td>Manager outreach to AE; consider executive re-engagement</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Champion stopped responding</td>
+                <td>Internal champion may have lost support or left</td>
+                <td>Multi-thread immediately; seek new EB contact</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Stage regression</td>
+                <td>Deal moved backwards — significant risk signal</td>
+                <td>Mandatory deal review with manager within 48 hours</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Close date pushed &gt;2×</td>
+                <td>Deal has slipped multiple times — serial slipper pattern</td>
+                <td>Reduce probability weighting; escalate for deal strategy review</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Competitor mentioned in last call</td>
+                <td>Active competitive evaluation in progress</td>
+                <td>Activate competitive battle card; request competitive call with prospect</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="call-intelligence">
+        <h2>Conversation Intelligence</h2>
+        <p>Conversation intelligence tools (Gong, Chorus) record, transcribe, and analyze every sales call. The RevOps application is primarily about quality control and pattern identification — not individual rep surveillance.</p>
+
+        <h3>RevOps Use Cases for Call Intelligence</h3>
+        <div class="info-row">
+          <div class="info-label">Win/loss pattern analysis</div>
+          <div class="info-value">Which discovery questions correlate with wins? Which objections appear in deals that eventually churn? Which competitive mentions correlate with losses? These patterns inform enablement, messaging, and ICP refinement.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Stage advancement verification</div>
+          <div class="info-value">Did the AE actually confirm budget in the discovery call, or did they just move the deal to "Qualified" in the CRM? Call intelligence lets RevOps audit stage criteria compliance at scale.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Onboarding quality signals</div>
+          <div class="info-value">Are CS calls covering the required onboarding milestones? Are customers expressing confusion at consistent points? These signals identify where the onboarding playbook needs adjustment.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Forecast validation</div>
+          <div class="info-value">A rep commits a deal but the last call transcript shows the prospect said "we're still evaluating other options." Call intelligence surfaces this contradiction before it becomes a missed forecast.</div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="data-hygiene">
+        <h2>Automated Data Hygiene</h2>
+        <p>CRM data quality is the most unglamorous RevOps problem and the one with the highest compounding cost. AI and automation can handle most of the routine hygiene work — making the "we don't have clean data" excuse obsolete.</p>
+
+        <div class="three-col">
+          <div class="card">
+            <div class="card-icon">🔄</div>
+            <h3>Auto-Enrichment</h3>
+            <p>Tools like Clearbit, ZoomInfo, and Clay auto-populate contact and account fields (title, company size, industry, tech stack) on create and update. Reps stop entering what systems already know.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🚨</div>
+            <h3>Hygiene Alerts</h3>
+            <p>Automated daily alerts to AEs and managers for: missing required fields, stale opportunities (no activity 7+ days), close dates in the past, and deals in stage longer than the average sales cycle.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🔀</div>
+            <h3>Duplicate Detection</h3>
+            <p>AI-powered duplicate matching identifies and merges duplicate contacts and accounts. A clean account hierarchy is the foundation of territory management, expansion tracking, and ABM.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-warning">
+          <div class="label callout-label">Critical</div>
+          <p>Auto-enrichment tools should <strong>enrich, not overwrite</strong>. Configure enrichment to fill blank fields only — not to replace rep-entered data. Overwrite rules that conflict with what reps know about their accounts erode trust in the CRM and reduce adoption.</p>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="lead-scoring">
+        <h2>Lead &amp; Account Scoring</h2>
+        <p>AI-powered lead and account scoring prioritizes where reps spend their time. The goal is not a perfect score — it is a score that meaningfully correlates with conversion outcomes, updated continuously as the model learns.</p>
+
+        <h3>Fit vs. Intent Scoring</h3>
+        <div class="two-col">
+          <div class="card">
+            <h3>Fit Score</h3>
+            <p>How closely does this account match your Ideal Customer Profile? Based on: company size, industry, revenue, geography, tech stack, growth signals, and hiring patterns.</p>
+            <p style="margin-top:var(--sp-3);font-size:0.85rem;color:var(--muted)">Static relative to the account — changes slowly over time.</p>
+          </div>
+          <div class="card">
+            <h3>Intent Score</h3>
+            <p>Is this account showing buying signals right now? Based on: website visits, content consumption, G2/Capterra reviews read, competitor comparison searches, job postings for roles that use your product.</p>
+            <p style="margin-top:var(--sp-3);font-size:0.85rem;color:var(--muted)">Dynamic — changes week over week as intent signals rise and fall.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-insight">
+          <div class="label callout-label">Routing Logic</div>
+          <p>The highest-priority accounts are <strong>High Fit + High Intent</strong>. These should route to your best-performing AEs with a 1-hour response SLA — not to an SDR sequence. High-fit, low-intent accounts are nurture targets. Low-fit, high-intent accounts are qualification calls, not deals.</p>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="content-automation">
+        <h2>Sales Content &amp; Outreach Automation</h2>
+        <p>AI-generated sales content has crossed the threshold of being genuinely useful — with the right human review layer. The goal is not to remove the human from outreach; it is to remove the blank-page problem and increase personalization at scale.</p>
+
+        <div class="info-row">
+          <div class="info-label">Personalized email drafts</div>
+          <div class="info-value">AI drafts first-touch and follow-up emails using company, role, and recent news data. Reps review, edit, and send. Output volume increases 3–5× without quality degradation — when review standards are enforced.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Meeting preparation</div>
+          <div class="info-value">AI generates pre-call briefs: prospect's LinkedIn history, recent company news, technology stack, likely pain points based on ICP patterns. Reps arrive prepared without 30 minutes of manual research.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Call summary and next steps</div>
+          <div class="info-value">Post-call AI summary captures: what was discussed, commitments made by both sides, next steps with dates. Pushes to CRM automatically. Eliminates the "I'll update the CRM later" problem that never gets resolved.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Proposal generation</div>
+          <div class="info-value">AI-assisted proposal generation pulls customer context from CRM, selects relevant case studies, and drafts a tailored proposal structure. Sales engineer or AE finalizes. Reduces proposal creation time from 4 hours to 45 minutes.</div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- AI STACK -->
+      <section class="section" id="ai-stack">
+        <h2>AI Tool Landscape for RevOps</h2>
+
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Category</th><th>Leading Tools</th><th>Best For</th><th>Stage</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">AI Forecasting</td>
+                <td>Clari, Aviso</td>
+                <td>Deal probability, pipeline risk, quarter-level forecast</td>
+                <td>$25M+ ARR</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Conversation Intel</td>
+                <td>Gong, Chorus</td>
+                <td>Call analysis, win/loss patterns, coaching</td>
+                <td>$15M+ ARR</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Data Enrichment</td>
+                <td>Clearbit, ZoomInfo, Clay</td>
+                <td>Auto-fill CRM fields, intent data, firmographics</td>
+                <td>Any</td>
+              </tr>
+              <tr>
+                <td class="col-metric">AI SDR / Outreach</td>
+                <td>Amplemarket, Artisan, 11x</td>
+                <td>Personalized prospecting at scale</td>
+                <td>$10M+ ARR</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Lead Scoring</td>
+                <td>MadKudu, 6sense, Bombora</td>
+                <td>Fit + intent scoring, ABM prioritization</td>
+                <td>$20M+ ARR</td>
+              </tr>
+              <tr>
+                <td class="col-metric">AI CRM Assistant</td>
+                <td>Salesforce Einstein, HubSpot AI</td>
+                <td>Native AI within CRM — deal insights, email drafting</td>
+                <td>Any (if using SFDC/HubSpot)</td>
+              </tr>
+              <tr>
+                <td class="col-metric">General AI (LLM)</td>
+                <td>Claude, ChatGPT, Gemini</td>
+                <td>Analysis, content drafting, report summarization, ad hoc queries</td>
+                <td>Any</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="build-vs-buy">
+        <h2>Build vs. Buy</h2>
+        <p>The default answer is buy — purpose-built AI tools for RevOps have 12–24 months of head start on any internal build. The exception is when your data model or process is sufficiently unique that no commercial tool fits.</p>
+
+        <div class="two-col">
+          <div class="card">
+            <h3>Buy When...</h3>
+            <ul style="list-style:disc;padding-left:1.2rem;margin-top:0.75rem">
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">The problem is common to most RevOps functions (forecasting, call analysis, CRM hygiene)</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">You need results in 2–3 months, not 12–18</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">You don't have a dedicated data scientist or ML engineer</li>
+              <li style="color:var(--ink-3);font-size:0.85rem">The vendor has trained their model on comparable companies' data</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Build When...</h3>
+            <ul style="list-style:disc;padding-left:1.2rem;margin-top:0.75rem">
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">Your product or GTM motion is genuinely unusual (PLG-heavy, usage-based pricing, multi-product complex)</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">You have a data warehouse with clean, rich history</li>
+              <li style="color:var(--ink-3);font-size:0.85rem;margin-bottom:0.5rem">You have a data science team with capacity</li>
+              <li style="color:var(--ink-3);font-size:0.85rem">The competitive advantage of the custom model outweighs the build cost</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- AUTOMATION -->
+      <section class="section" id="automation-map">
+        <h2>What to Automate First</h2>
+        <p>Automation priority is determined by two factors: volume (how often does this happen?) and cost of manual execution (how much RevOps time does this consume?). Start with high-volume, high-cost manual tasks.</p>
+
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Task</th><th>Volume</th><th>Manual Cost</th><th>Automation Complexity</th><th>Priority</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">CRM field auto-population (enrichment)</td>
+                <td>High</td>
+                <td>High (rep time)</td>
+                <td>Low</td>
+                <td><span class="badge badge-bad">Do First</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Hygiene alerts (stale deals, missing fields)</td>
+                <td>High</td>
+                <td>Medium</td>
+                <td>Low</td>
+                <td><span class="badge badge-bad">Do First</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Lead routing and assignment</td>
+                <td>High</td>
+                <td>High</td>
+                <td>Medium</td>
+                <td><span class="badge badge-bad">Do First</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Daily pipeline digest (auto-report)</td>
+                <td>Daily</td>
+                <td>Medium (RevOps time)</td>
+                <td>Low</td>
+                <td><span class="badge badge-warn">Do Second</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">SLA monitoring and alerting</td>
+                <td>Continuous</td>
+                <td>High (if manual)</td>
+                <td>Medium</td>
+                <td><span class="badge badge-warn">Do Second</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Post-call CRM update (AI summary → CRM)</td>
+                <td>High</td>
+                <td>High (rep time)</td>
+                <td>Medium</td>
+                <td><span class="badge badge-warn">Do Second</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Commission calculation</td>
+                <td>Monthly</td>
+                <td>Very high</td>
+                <td>High</td>
+                <td><span class="badge badge-accent">Do Third</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Renewal risk alerting (CS)</td>
+                <td>Ongoing</td>
+                <td>High</td>
+                <td>High</td>
+                <td><span class="badge badge-accent">Do Third</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="replaces-manual">
+        <h2>Where AI Replaces Manual RevOps Work</h2>
+        <p>These are the RevOps tasks that AI is replacing — not augmenting. Within 2–3 years, RevOps professionals who are not using AI for these tasks will be significantly slower and more expensive than those who are.</p>
+
+        <div class="info-row">
+          <div class="info-label">Weekly pipeline report assembly</div>
+          <div class="info-value">Was: 2–3 hours of CRM export, Excel manipulation, and slide building. Now: automated dashboard updated in real time. RevOps role shifts from report building to insight interpretation.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Win/loss analysis</div>
+          <div class="info-value">Was: manual call review and rep interview. Now: AI synthesizes call transcripts, competitive mentions, and deal outcomes into pattern reports. RevOps role shifts from research to strategy.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Data deduplication and enrichment</div>
+          <div class="info-value">Was: periodic data cleaning sprints consuming weeks of RevOps time. Now: continuous automated enrichment and duplicate flagging. RevOps role shifts from cleaning to governance.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Forecast roll-up</div>
+          <div class="info-value">Was: manual consolidation of manager submissions into a spreadsheet each week. Now: automated aggregation with AI-generated variance commentary. RevOps role shifts from admin to analysis.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">CRM field updates post-call</div>
+          <div class="info-value">Was: rep responsibility, usually done poorly or not at all. Now: AI call summary auto-populates next steps, key insights, and close probability fields. Data quality improves without rep behavior change.</div>
+        </div>
+      </section>
+
+      <section class="section" id="implementation">
+        <h2>Implementation Approach</h2>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-body">
+              <h4>Fix the foundation (weeks 1–4)</h4>
+              <p>Audit CRM completeness. Enforce required fields. Clean duplicates. Establish consistent stage definitions. No AI tool deployed until this is done.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-body">
+              <h4>Automate hygiene (weeks 5–8)</h4>
+              <p>Deploy enrichment (Clearbit or ZoomInfo). Set up hygiene alerts in CRM. Automate daily pipeline digest. These deliver immediate ROI with low implementation complexity.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-body">
+              <h4>Add conversation intelligence (weeks 9–12)</h4>
+              <p>Deploy Gong or Chorus. Train managers on how to use call data in pipeline reviews. Establish the first AI-informed report (e.g., "which deals have no recorded discovery call?").</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <div class="step-body">
+              <h4>Deploy AI forecasting (quarter 2+)</h4>
+              <p>Only after 3 months of clean data under the new hygiene standards. Run AI forecast in parallel with human forecast for 6–8 weeks before switching to AI-primary. Track model accuracy vs. human accuracy.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">5</div>
+            <div class="step-body">
+              <h4>Expand to scoring and automation (quarter 3+)</h4>
+              <p>Lead scoring, account scoring, automated nurture sequences, renewal risk alerts. Each requires the earlier layers to be working reliably before adding complexity.</p>
+            </div>
+          </div>
+        </div>
+        <div class="snapshot">
+          <div class="snapshot-lbl">Before / After — $48M ARR B2B Marketplace</div>
+          <p><strong>Before:</strong> Deployed an AI forecasting platform in month one of the RevOps transformation. CRM had three years of inconsistent data, stage definitions had changed twice, and reps were not logging activity. The AI model trained on noise. At quarter-end, the AI called $8.2M; actual was $6.1M — worse than the sales manager's manual call. The tool was blamed, not the data. <strong>After:</strong> Rebuilt the program in the correct sequence: data hygiene first, conversation intelligence second, AI forecasting third — only after 90 days of clean data. By quarter two of year two, the AI forecast was within 4% of actual, and the VP of Sales trusted the number enough to share it with the board before quarter close.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">ROS</div>
+          <div class="logo-text-wrap">
+            <div class="logo-name">RevOps OS</div>
+            <div class="logo-tagline">Revenue Operating System</div>
+          </div>
+        </div>
+        <p class="footer-desc">The definitive operating playbook for RevOps leaders at SMB tech companies scaling from $10M to $100M ARR.</p>
+        <p class="footer-author">Curated by <a href="about.html">Ittay Yaffe</a> &middot; Global RevOps Specialist</p>
+      </div>
+      <div class="footer-col">
+        <h4>AI in RevOps</h4>
+        <a href="#forecasting-ai">AI Forecasting</a>
+        <a href="#pipeline-intelligence">Pipeline Intelligence</a>
+        <a href="#call-intelligence">Conversation Intel</a>
+        <a href="#automation-map">What to Automate</a>
+        <a href="#ai-stack">AI Tool Landscape</a>
+      </div>
+      <div class="footer-col">
+        <h4>Also In</h4>
+        <a href="stack.html">Full Tech Stack</a>
+        <a href="playbook.html">RevOps Playbook</a>
+        <a href="metrics.html">Metrics</a>
+        <a href="reporting.html">Reporting</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="resources.html">Glossary</a>
+        <a href="planning.html">Planning</a>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 RevOps OS · Built for SMB Tech Revenue Leaders</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

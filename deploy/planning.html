@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planning &amp; Strategy — RevOps OS</title>
+<meta name="description" content="RevOps planning frameworks: annual revenue planning, headcount modeling, capacity planning, pipeline model, and scenario planning for SMB tech.">
+<meta property="og:title" content="Planning & Strategy — RevOps OS">
+<meta property="og:description" content="Annual revenue planning, headcount modeling, and scenario planning frameworks for SMB tech RevOps leaders.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">ROS</div>
+      <div class="logo-text-wrap">
+        <div class="logo-name">RevOps OS</div>
+        <div class="logo-tagline">Revenue Operating System</div>
+      </div>
+    </a>
+    <nav class="nav-primary">
+      <a href="index.html">Home</a>
+      <a href="playbook.html">RevOps Playbook</a>
+      <a href="metrics.html">Metrics &amp; Benchmarks</a>
+      <a href="stack.html">Tools &amp; Stack</a>
+      <a href="reporting.html">Reporting</a>
+      <a href="planning.html" class="active">Planning</a>
+      <a href="ai.html">AI in RevOps</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">☾</button>
+      <button class="icon-btn" data-search aria-label="Search (⌘K)">⌕</button>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="metrics.html" class="btn btn-outline">Benchmarks</a>
+      <a href="reporting.html" class="btn btn-primary">Reporting</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-wrap">
+  <aside class="sidebar">
+    <div class="sb-group">
+      <div class="sb-group-label">Annual Planning</div>
+      <nav>
+        <a href="#annual" class="sb-link active"><span class="dot"></span>Planning Framework</a>
+        <a href="#annual-process" class="sb-link"><span class="dot"></span>Process &amp; Timeline</a>
+        <a href="#target-setting" class="sb-link"><span class="dot"></span>Target Setting</a>
+        <a href="#common-failures" class="sb-link"><span class="dot"></span>Common Failures</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Headcount Modeling</div>
+      <nav>
+        <a href="#headcount" class="sb-link"><span class="dot"></span>When to Hire</span></a>
+        <a href="#sales-capacity" class="sb-link"><span class="dot"></span>Sales Capacity Model</a>
+        <a href="#cs-capacity" class="sb-link"><span class="dot"></span>CS Capacity Model</a>
+        <a href="#sdr-model" class="sb-link"><span class="dot"></span>SDR Model</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Pipeline Model</div>
+      <nav>
+        <a href="#pipeline-model" class="sb-link"><span class="dot"></span>Pipeline Requirements</a>
+        <a href="#sourcing-plan" class="sb-link"><span class="dot"></span>Pipeline Sourcing Plan</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Scenario Planning</div>
+      <nav>
+        <a href="#scenarios" class="sb-link"><span class="dot"></span>Three-Scenario Model</a>
+        <a href="#sensitivity" class="sb-link"><span class="dot"></span>Sensitivity Analysis</a>
+        <a href="#contingency" class="sb-link"><span class="dot"></span>Contingency Plans</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="pg-header">
+        <div class="label">Planning &amp; Strategy</div>
+        <h1>How to build an annual revenue plan that actually works</h1>
+        <p class="lead">Most annual plans fail because they start with a board number and work backward. A plan built on capacity reality, pipeline requirements, and historical conversion rates will be both achievable and credible — to the board and to the team.</p>
+      </div>
+
+      <!-- ANNUAL PLANNING -->
+      <section class="section" id="annual">
+        <h2>Annual Planning Framework</h2>
+        <p>The annual revenue plan is the operating contract between the GTM organization and company leadership. It defines what the revenue engine will produce, what inputs it requires (people, pipeline, programs), and what the acceptable variance range is.</p>
+
+        <div class="callout callout-danger">
+          <div class="label callout-label">The Wrong Way to Plan</div>
+          <p>Top-down planning — taking a board-mandated growth target and distributing it as quota — produces quotas that are disconnected from capacity reality. If your quota model starts with "we need $X, divide by number of reps," your attainment distribution will reflect that arbitrariness. More than 40% of reps missing quota is usually a planning failure, not a performance failure.</p>
+        </div>
+
+        <h3>The Two-Pass Approach</h3>
+        <p>A credible annual plan requires two independent models that must be reconciled. The gap between them is the planning conversation.</p>
+
+        <div class="two-col">
+          <div class="card">
+            <h3>Pass 1: Bottoms-Up</h3>
+            <p>Start with rep capacity. How many fully-ramped AEs will you have on the first day of each quarter? What is each rep's realistic quota based on territory potential? What is the aggregate attainable ARR from this capacity?</p>
+            <p style="margin-top:var(--sp-3);font-size:0.85rem"><strong>Output:</strong> The maximum revenue the current team can realistically produce without additional headcount or heroics.</p>
+          </div>
+          <div class="card">
+            <h3>Pass 2: Tops-Down</h3>
+            <p>Start with the strategic target. What ARR does the business need to reach its next milestone (next funding round, profitability, IPO readiness)? What growth rate is required to maintain or accelerate market position?</p>
+            <p style="margin-top:var(--sp-3);font-size:0.85rem"><strong>Output:</strong> The revenue target the business needs, independent of current capacity.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-insight">
+          <div class="label callout-label">Reconciliation</div>
+          <p>The gap between bottoms-up and tops-down is the planning conversation: <strong>how much of the gap is closed by new hires, how much by productivity improvement, how much by marketing investment, and how much is accepted as a stretch target?</strong> Every dollar of the gap must be accounted for in the plan.</p>
+        </div>
+      </section>
+
+      <section class="section" id="annual-process">
+        <h2>Planning Process &amp; Timeline</h2>
+        <p>Annual planning for a fiscal year beginning January 1 should start no later than October 1. Most companies start too late and rush the final model — producing a plan that isn't trusted by the people executing it.</p>
+
+        <div class="cadence-list">
+          <div class="cadence-item">
+            <span class="cadence-tag">Oct 1–15</span>
+            <div class="cadence-body">
+              <h4>Historical Analysis &amp; Assumptions</h4>
+              <p>RevOps pulls trailing 4-quarter performance: conversion rates by stage, average deal size by segment, ramp curves by hire cohort, NRR by cohort. These become the model inputs. Assumptions that deviate from history require explicit justification.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">Oct 15–31</span>
+            <div class="cadence-body">
+              <h4>Bottoms-Up Capacity Model</h4>
+              <p>Model each rep's capacity by quarter — accounting for ramp, attrition (assume 15–20% annual), and new hires. Produce a realistic attainment range for the year. Share with sales leadership for sanity check before Finance sees it.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">Nov 1–15</span>
+            <div class="cadence-body">
+              <h4>Strategic Target Alignment</h4>
+              <p>Finance and leadership align on the tops-down target. RevOps presents the bottoms-up number alongside the tops-down target and quantifies the gap. This is the most important conversation in the planning cycle.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">Nov 15–30</span>
+            <div class="cadence-body">
+              <h4>Headcount &amp; Pipeline Plan</h4>
+              <p>If there is a gap, close it with: (a) additional headcount plan — hire dates, ramp assumptions, cost; (b) pipeline sourcing plan — what volume and by when; (c) productivity improvement plan — what process or enablement changes drive uplift.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">Dec 1–15</span>
+            <div class="cadence-body">
+              <h4>Quota Setting &amp; Territory Design</h4>
+              <p>Individual quotas set as a function of territory potential, not as a division of aggregate target. Territory adjustments made. Comp plans reviewed and aligned to new quotas. Signed by leadership before December 31.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">Dec 15–31</span>
+            <div class="cadence-body">
+              <h4>Kickoff Preparation</h4>
+              <p>SKO content aligned to annual plan priorities. Marketing programs mapped to pipeline requirements by quarter. CS expansion targets set. The plan is only real when every function knows their contribution to it.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="target-setting">
+        <h2>Target Setting Methodology</h2>
+
+        <h3>Quota Setting Principles</h3>
+        <div class="info-row">
+          <div class="info-label">Quota-to-OTE ratio</div>
+          <div class="info-value">Target 4–6× OTE for AEs. Below 4× means the business cannot sustain the comp plan at planned attainment. Above 8× signals quotas may be unattainable or reps are underpaid vs. market.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Territory potential validation</div>
+          <div class="info-value">Each territory should have a total addressable pipeline potential of at least 2× annual quota. If territory TAM is below quota, the quota is wrong — not the rep.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Ramp quota</div>
+          <div class="info-value">New hire quota schedule: Month 1–2: 0%. Month 3: 25%. Month 4: 50%. Month 5: 75%. Month 6+: 100%. Adjust based on your actual historical ramp data — don't use industry averages for this.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Attainment distribution target</div>
+          <div class="info-value">A well-set quota produces 70–80% attainment among fully-ramped reps. If &gt;90% are hitting quota, quotas are too low. If &lt;55%, quotas are too high or territory design is broken.</div>
+        </div>
+
+        <h3>Marketing Target Setting</h3>
+        <p>Marketing targets must be derived from pipeline requirements, not from year-over-year budget math. The correct starting point is: "How much pipeline does Sales need, by segment and quarter? What share must Marketing source? Given conversion rates, what MQL volume produces that pipeline?"</p>
+
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Input</th><th>Example</th><th>How to Calculate</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">ARR target (new logo)</td>
+                <td>$8M</td>
+                <td>From annual plan</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Required pipeline (3.5× coverage)</td>
+                <td>$28M</td>
+                <td>ARR target × 3.5</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Marketing-sourced pipeline (60%)</td>
+                <td>$16.8M</td>
+                <td>Pipeline × Marketing % contribution</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Avg opportunity value</td>
+                <td>$42K</td>
+                <td>From CRM historical data</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Opportunities required (Mktg)</td>
+                <td>400</td>
+                <td>$16.8M ÷ $42K</td>
+              </tr>
+              <tr>
+                <td class="col-metric">SQL → Opp conversion (70%)</td>
+                <td>571 SQLs needed</td>
+                <td>400 ÷ 70%</td>
+              </tr>
+              <tr>
+                <td class="col-metric">MQL → SQL conversion (20%)</td>
+                <td>2,857 MQLs needed</td>
+                <td>571 ÷ 20%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="common-failures">
+        <h2>Common Planning Failures</h2>
+        <div class="info-row">
+          <div class="info-label">Starting with the board number</div>
+          <div class="info-value">Taking a top-down growth target and working backwards without validating against capacity produces a plan that is aspirational at best, dishonest at worst. Every number must be traceable to a real operational assumption.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Ignoring attrition</div>
+          <div class="info-value">Most capacity models assume zero rep attrition. Historical attrition of 15–20% annually means you must plan for rep departures. A plan that doesn't model attrition will underdeliver on capacity in Q3 and Q4.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Optimistic ramp assumptions</div>
+          <div class="info-value">Planning assumes 90-day ramp; actual ramp is 150 days. The hiring plan looks right on paper but Q1 and Q2 capacity is materially lower than modeled. Use actual ramp data from your last 12 months of hires.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">No pipeline sourcing plan</div>
+          <div class="info-value">Quarterly pipeline targets without a sourcing plan are wishes. For every $1M of pipeline needed, document which channels will produce it, by when, and who owns each channel's output.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Completing the plan in December</div>
+          <div class="info-value">A plan delivered to reps on January 2 gives them no time to internalize it, align their territory strategy, or raise concerns before Q1 begins. Quotas should be signed by December 15 at the latest.</div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- HEADCOUNT MODELING -->
+      <section class="section" id="headcount">
+        <h2>Headcount Modeling</h2>
+        <p>Headcount is the largest cost in a scaling GTM organization and the longest-lead-time investment. A rep hired in April is unlikely to be fully productive before Q3. The headcount plan must be built at the start of the year and updated monthly.</p>
+      </section>
+
+      <section class="section" id="sales-capacity">
+        <h2>Sales Capacity Model</h2>
+
+        <div class="callout callout-insight">
+          <div class="label callout-label">The Core Formula</div>
+          <p><strong>Attainable ARR = Σ (Rep Quota × Ramp Factor × Attainment Assumption)</strong><br><br>
+          For each rep, multiply their annual quota by their ramp factor for the year (based on hire date) and by a realistic attainment assumption (e.g., 80% of reps achieve 85% of quota). Sum across all reps to get total attainable ARR.</p>
+        </div>
+
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Rep Cohort</th><th>Annual Quota</th><th>Ramp Factor</th><th>Attainment</th><th>Expected ARR</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">Existing reps (fully ramped)</td>
+                <td>$800K</td>
+                <td>1.0×</td>
+                <td>80%</td>
+                <td>$640K per rep</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Hire in January (ramp by April)</td>
+                <td>$800K</td>
+                <td>0.75×</td>
+                <td>75%</td>
+                <td>$450K per rep</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Hire in April (ramp by July)</td>
+                <td>$800K</td>
+                <td>0.50×</td>
+                <td>70%</td>
+                <td>$280K per rep</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Hire in July (ramp by Oct)</td>
+                <td>$800K</td>
+                <td>0.25×</td>
+                <td>65%</td>
+                <td>$130K per rep</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>When to Hire</h3>
+        <div class="info-row">
+          <div class="info-label">Hire when coverage drops below 3.5×</div>
+          <div class="info-value">Pipeline coverage below 3.5× for the following quarter is the clearest signal that you need more capacity — either more pipeline sources or more AEs to work the pipeline you have.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Hire 6 months before you need the output</div>
+          <div class="info-value">With a 90–120 day ramp, a rep hired in January won't be fully contributing until April at the earliest. Plan headcount needs 2 quarters ahead, not 1.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Don't hire to fix a retention problem</div>
+          <div class="info-value">If NRR is below 95%, adding sales headcount accelerates revenue leakage. Fix retention before scaling acquisition. New logos lost in 12 months cost more than the ARR they brought in.</div>
+        </div>
+      </section>
+
+      <section class="section" id="cs-capacity">
+        <h2>CS Capacity Model</h2>
+        <p>CS capacity is typically measured in ARR per CSM — the book of business each CSM manages. This ratio must be planned against projected customer growth and ARR concentration risk.</p>
+
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Segment</th><th>ARR per CSM (Target)</th><th>ARR per CSM (Max)</th><th>Risk Signal</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">SMB (&lt;$10K ACV)</td>
+                <td>$1.5M–$2.5M</td>
+                <td>$3M</td>
+                <td>Above $3M → reactive-only CS (high churn risk)</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Mid-Market ($10K–$50K)</td>
+                <td>$2M–$4M</td>
+                <td>$5M</td>
+                <td>Above $4M → onboarding quality degrades</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Commercial ($50K–$150K)</td>
+                <td>$3M–$6M</td>
+                <td>$8M</td>
+                <td>Above $6M → renewal attention lapses</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="sdr-model">
+        <h2>SDR Capacity Model</h2>
+
+        <div class="info-row">
+          <div class="info-label">SDR-to-AE ratio</div>
+          <div class="info-value">Typical benchmark: 1 SDR per 3–4 AEs in a sales-led motion. In an outbound-heavy model, 1:2 is common. In a strong inbound motion, 1:5 or 1:6 can work. Derive from your actual SDR-to-pipeline output, not benchmarks.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">SDR output target</div>
+          <div class="info-value">A fully-ramped SDR should generate 8–15 qualified meetings per month in a standard B2B SaaS motion. Below 6 signals ICP or messaging problems, not necessarily effort. Track meeting → opportunity conversion, not just meetings booked.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">SDR ramp time</div>
+          <div class="info-value">60–90 days to full productivity. First 30 days: product and process training. Days 30–60: supervised prospecting. Day 60+: full quota. Anything longer signals onboarding quality issues.</div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- PIPELINE MODEL -->
+      <section class="section" id="pipeline-model">
+        <h2>Pipeline Requirements Model</h2>
+        <p>Every quarterly revenue target implies a specific pipeline requirement. RevOps must translate the ARR target into pipeline input requirements and verify that the sourcing plan produces enough pipeline, early enough.</p>
+
+        <div class="callout callout-insight">
+          <div class="label callout-label">The Pipeline Math</div>
+          <p>If Q3 ARR target is $3M new logo ARR, and the team's blended win rate is 25%, then you need $12M of pipeline at the start of Q3 to hit that target at 3× coverage — with some entering during the quarter. At $40K average deal size, that's 300 open opportunities. Work backwards from this to understand the MQL volume, SDR meetings, and marketing program investment required.</p>
+        </div>
+
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Quarter</th><th>New Logo Target</th><th>Pipeline Required (3.5×)</th><th>Avg Deal Size</th><th>Opportunities Needed</th></tr></thead>
+            <tbody>
+              <tr><td class="col-metric">Q1</td><td>$1.8M</td><td>$6.3M</td><td>$35K</td><td>180</td></tr>
+              <tr><td class="col-metric">Q2</td><td>$2.2M</td><td>$7.7M</td><td>$38K</td><td>203</td></tr>
+              <tr><td class="col-metric">Q3</td><td>$2.8M</td><td>$9.8M</td><td>$40K</td><td>245</td></tr>
+              <tr><td class="col-metric">Q4</td><td>$3.2M</td><td>$11.2M</td><td>$42K</td><td>267</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="sourcing-plan">
+        <h2>Pipeline Sourcing Plan</h2>
+        <p>The sourcing plan allocates pipeline responsibility across channels. Without this, "we need more pipeline" is not an actionable instruction. With it, every function knows exactly what they owe.</p>
+
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Source</th><th>% of Pipeline</th><th>Owner</th><th>Input Required</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">Inbound / Marketing</td>
+                <td>50–60%</td>
+                <td>CMO / Marketing Ops</td>
+                <td>MQL volume by channel, conversion to SQL</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Outbound / SDR-sourced</td>
+                <td>20–30%</td>
+                <td>Head of SDR / Sales Dev</td>
+                <td>Sequences, call volume, ICP targeting lists</td>
+              </tr>
+              <tr>
+                <td class="col-metric">AE self-sourced</td>
+                <td>10–15%</td>
+                <td>Sales Manager / AEs</td>
+                <td>Networking, expansion from existing accounts, referrals</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Partner / Channel</td>
+                <td>5–15%</td>
+                <td>Partnerships / Revenue</td>
+                <td>Partner-sourced referrals, co-sell activity</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- SCENARIO PLANNING -->
+      <section class="section" id="scenarios">
+        <h2>Three-Scenario Annual Plan</h2>
+        <p>An annual plan built on a single set of assumptions will be wrong. The question is not whether it will be wrong, but in which direction and by how much. Building three scenarios forces explicit acknowledgment of the key assumptions and their sensitivity.</p>
+
+        <div class="three-col">
+          <div class="card">
+            <h3 style="color:var(--bad)">Conservative (80% of Base)</h3>
+            <p>Assumes: win rate 2pp below trailing average, AE attrition 5pp above plan, one major pipeline channel underperforms by 30%. Used for: cash management, downside hiring triggers, minimum operating cost targets.</p>
+          </div>
+          <div class="card">
+            <h3 style="color:var(--good)">Base (Plan)</h3>
+            <p>Assumes: trailing average conversion rates, planned headcount achieved on schedule, no major market disruption. Used for: operational budget, headcount plan, standard resource allocation.</p>
+          </div>
+          <div class="card">
+            <h3 style="color:var(--elite)">Optimistic (115–120% of Base)</h3>
+            <p>Assumes: win rate 2pp above average, 90% of reps at or above quota, partner channel outperforms. Used for: identifying upside investments, where to deploy incremental budget if Q1/Q2 are above plan.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sensitivity">
+        <h2>Sensitivity Analysis</h2>
+        <p>Understanding which assumptions have the largest impact on the annual outcome lets you focus monitoring — and intervention — on the variables that matter most.</p>
+
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Assumption</th><th>Base Case</th><th>1pp Change Impact on ARR</th><th>Priority to Monitor</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">Win rate</td>
+                <td>25%</td>
+                <td>±$400K–$800K (varies by volume)</td>
+                <td><span class="badge badge-bad">Critical</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Average deal size</td>
+                <td>$40K ACV</td>
+                <td>±$200–$400K per $1K change</td>
+                <td><span class="badge badge-bad">Critical</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">MQL → SQL conversion</td>
+                <td>20%</td>
+                <td>±$150–$300K</td>
+                <td><span class="badge badge-warn">High</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Rep quota attainment</td>
+                <td>80%</td>
+                <td>±$120K per rep per 1pp change</td>
+                <td><span class="badge badge-warn">High</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">NRR</td>
+                <td>112%</td>
+                <td>±$80K per 1pp change on existing base</td>
+                <td><span class="badge badge-accent">Medium</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="contingency">
+        <h2>Contingency Planning</h2>
+        <p>Every annual plan should include pre-defined trigger points that activate specific responses — without requiring a new planning process. Triggers and responses should be agreed in advance, not debated when the problem is already upon you.</p>
+
+        <div class="cadence-list">
+          <div class="cadence-item">
+            <span class="cadence-tag">Trigger</span>
+            <div class="cadence-body">
+              <h4>Q1 closes at &lt;85% of target</h4>
+              <p><strong>Response:</strong> Activate pipeline acceleration program (partner outreach, paid pipeline events). Freeze discretionary headcount. Review ICP and messaging for Q2. Reassess Q2–Q4 targets by March 31.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">Trigger</span>
+            <div class="cadence-body">
+              <h4>Win rate falls &gt;3pp below trailing average for two consecutive months</h4>
+              <p><strong>Response:</strong> Win/loss analysis within 30 days. Sales methodology review. Competitive intelligence refresh. Targeted deal coaching for bottom quartile AEs.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">Trigger</span>
+            <div class="cadence-body">
+              <h4>NRR falls below 105% for two consecutive quarters</h4>
+              <p><strong>Response:</strong> Freeze new logo investment above plan. Double CS headcount hiring. Launch customer health audit. Churn root cause analysis presented to board within 60 days.</p>
+            </div>
+          </div>
+          <div class="cadence-item">
+            <span class="cadence-tag">Trigger</span>
+            <div class="cadence-body">
+              <h4>Magic Number falls below 0.5</h4>
+              <p><strong>Response:</strong> Halt incremental S&amp;M investment. CAC analysis by channel — pause lowest-performing channels. Fix unit economics before next budget cycle. Present plan to CFO within 30 days.</p>
+            </div>
+          </div>
+        </div>
+        <div class="snapshot">
+          <div class="snapshot-lbl">Before / After — $55M ARR Enterprise SaaS</div>
+          <p><strong>Before:</strong> Annual plan built top-down: CFO set a $72M ARR target, VP Sales accepted it without bottoms-up validation. No scenario model, no trigger-based contingency. By March it was clear the plan assumed a hiring ramp that could not happen — the org missed the year by 38%. <strong>After:</strong> RevOps introduced a three-scenario plan (base, upside, downside) built from rep capacity and historical ramp curves. Year two, the company hit 97% of the base-case number and had pre-approved playbooks ready when two key reps resigned in Q2.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">ROS</div>
+          <div class="logo-text-wrap">
+            <div class="logo-name">RevOps OS</div>
+            <div class="logo-tagline">Revenue Operating System</div>
+          </div>
+        </div>
+        <p class="footer-desc">The definitive operating playbook for RevOps leaders at SMB tech companies scaling from $10M to $100M ARR.</p>
+        <p class="footer-author">Curated by <a href="about.html">Ittay Yaffe</a> &middot; Global RevOps Specialist</p>
+      </div>
+      <div class="footer-col">
+        <h4>Planning</h4>
+        <a href="#annual">Annual Planning</a>
+        <a href="#headcount">Headcount Modeling</a>
+        <a href="#pipeline-model">Pipeline Model</a>
+        <a href="#scenarios">Scenario Planning</a>
+      </div>
+      <div class="footer-col">
+        <h4>Also In</h4>
+        <a href="playbook.html">RevOps Playbook</a>
+        <a href="metrics.html">Metrics</a>
+        <a href="reporting.html">Reporting</a>
+        <a href="stack.html">Tools &amp; Stack</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="ai.html">AI in RevOps</a>
+        <a href="resources.html">Glossary</a>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 RevOps OS · Built for SMB Tech Revenue Leaders</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

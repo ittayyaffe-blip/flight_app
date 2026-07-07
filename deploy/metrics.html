@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metrics &amp; Benchmarks — RevOps OS</title>
+<meta name="description" content="SMB tech RevOps benchmarks: revenue, funnel, forecasting, efficiency, and retention metrics with targets for $10M–$100M ARR companies.">
+<meta property="og:title" content="Metrics & Benchmarks — RevOps OS">
+<meta property="og:description" content="Every key RevOps metric with below/target/elite benchmarks for $10M–$100M ARR SMB tech companies.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">ROS</div>
+      <div class="logo-text-wrap">
+        <div class="logo-name">RevOps OS</div>
+        <div class="logo-tagline">Revenue Operating System</div>
+      </div>
+    </a>
+    <nav class="nav-primary">
+      <a href="index.html">Home</a>
+      <a href="playbook.html">RevOps Playbook</a>
+      <a href="metrics.html" class="active">Metrics &amp; Benchmarks</a>
+      <a href="stack.html">Tools &amp; Stack</a>
+      <a href="reporting.html">Reporting</a>
+      <a href="planning.html">Planning</a>
+      <a href="ai.html">AI in RevOps</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">☾</button>
+      <button class="icon-btn" data-search aria-label="Search (⌘K)">⌕</button>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="playbook.html" class="btn btn-outline">Playbook</a>
+      <a href="reporting.html" class="btn btn-primary">Templates</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-wrap">
+  <aside class="sidebar">
+    <div class="sb-group">
+      <div class="sb-group-label">Revenue Metrics</div>
+      <nav>
+        <a href="#revenue" class="sb-link active"><span class="dot"></span>ARR &amp; Growth</a>
+        <a href="#mrr-movements" class="sb-link"><span class="dot"></span>MRR Movements</a>
+        <a href="#revenue-quality" class="sb-link"><span class="dot"></span>Revenue Quality</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Funnel Metrics</div>
+      <nav>
+        <a href="#funnel" class="sb-link"><span class="dot"></span>Funnel Overview</a>
+        <a href="#conversion" class="sb-link"><span class="dot"></span>Conversion Rates</a>
+        <a href="#velocity" class="sb-link"><span class="dot"></span>Pipeline Velocity</a>
+        <a href="#deal-age" class="sb-link"><span class="dot"></span>Deal Age &amp; Slippage</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Forecasting Metrics</div>
+      <nav>
+        <a href="#forecasting" class="sb-link"><span class="dot"></span>Accuracy &amp; Bias</a>
+        <a href="#coverage" class="sb-link"><span class="dot"></span>Pipeline Coverage</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Efficiency Metrics</div>
+      <nav>
+        <a href="#efficiency" class="sb-link"><span class="dot"></span>CAC &amp; Payback</a>
+        <a href="#magic-number" class="sb-link"><span class="dot"></span>Magic Number</a>
+        <a href="#rep-productivity" class="sb-link"><span class="dot"></span>Rep Productivity</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Retention Metrics</div>
+      <nav>
+        <a href="#retention" class="sb-link"><span class="dot"></span>NRR &amp; GRR</a>
+        <a href="#churn" class="sb-link"><span class="dot"></span>Churn Analysis</a>
+        <a href="#expansion" class="sb-link"><span class="dot"></span>Expansion Revenue</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">PLG Metrics</div>
+      <nav>
+        <a href="#plg" class="sb-link"><span class="dot"></span>Product-Led Growth</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="pg-header">
+        <div class="label">Metrics &amp; Benchmarks</div>
+        <h1>The numbers that define a healthy revenue engine</h1>
+        <p class="lead">Every metric includes a definition, formula, target benchmark for SMB tech ($10M–$100M ARR), common mistakes, and how to improve it. These are not aspirational targets — they are operational thresholds.</p>
+      </div>
+
+      <!-- CALCULATORS -->
+      <div class="calcs-section">
+        <div class="calcs-section-hdr">Interactive Calculators</div>
+        <div class="calcs-grid">
+
+          <!-- Pipeline Coverage -->
+          <div class="calc-card">
+            <h4>Pipeline Coverage Calculator</h4>
+            <p class="calc-desc">How much pipeline do you need to hit your target? Enter your quarter's revenue target, win rate, and average deal size.</p>
+            <div class="calc-fields">
+              <div class="calc-field">
+                <label>Revenue Target ($)</label>
+                <input id="cp-target" type="number" placeholder="e.g. 500000" min="0">
+              </div>
+              <div class="calc-field">
+                <label>Win Rate (%)</label>
+                <input id="cp-winrate" type="number" placeholder="e.g. 25" min="1" max="100">
+              </div>
+              <div class="calc-field">
+                <label>Average Deal Size ($)</label>
+                <input id="cp-deal" type="number" placeholder="e.g. 30000" min="0">
+              </div>
+            </div>
+            <button class="calc-run-btn" onclick="runPipelineCalc()">Calculate Required Pipeline</button>
+            <div class="calc-out" id="pipeline-out"></div>
+          </div>
+
+          <!-- CAC Payback -->
+          <div class="calc-card">
+            <h4>CAC Payback Calculator</h4>
+            <p class="calc-desc">How long does it take to recover your customer acquisition cost? Includes Magic Number output.</p>
+            <div class="calc-fields">
+              <div class="calc-field">
+                <label>Quarterly S&amp;M Spend ($)</label>
+                <input id="cc-spend" type="number" placeholder="e.g. 400000" min="0">
+              </div>
+              <div class="calc-field">
+                <label>Net New ARR this Quarter ($)</label>
+                <input id="cc-newarr" type="number" placeholder="e.g. 300000" min="0">
+              </div>
+              <div class="calc-field">
+                <label>Gross Margin (%)</label>
+                <input id="cc-margin" type="number" placeholder="e.g. 75" min="1" max="100">
+              </div>
+              <div class="calc-field">
+                <label>New Customers Acquired</label>
+                <input id="cc-customers" type="number" placeholder="e.g. 10" min="1">
+              </div>
+            </div>
+            <button class="calc-run-btn" onclick="runCACCalc()">Calculate CAC Payback</button>
+            <div class="calc-out" id="cac-out"></div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- REVENUE METRICS -->
+      <section class="section" id="revenue">
+        <h2>Revenue Metrics</h2>
+        <p>Revenue metrics measure the size, growth, and quality of your recurring revenue base. At $10M–$100M ARR, growth rate and revenue quality (NRR, GRR) are the two most important signals.</p>
+
+        <div class="metric-grid">
+          <div class="metric-card">
+            <div class="mc-label">ARR Growth Rate</div>
+            <div class="mc-value">80–120%</div>
+            <div class="mc-sub">$10M–$25M ARR target</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">ARR Growth Rate</div>
+            <div class="mc-value">50–80%</div>
+            <div class="mc-sub">$25M–$50M ARR target</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">ARR Growth Rate</div>
+            <div class="mc-value">35–60%</div>
+            <div class="mc-sub">$50M–$100M ARR target</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">Rule of 40</div>
+            <div class="mc-value">40+</div>
+            <div class="mc-sub">Growth % + Profit margin %. Elite = 60+.</div>
+          </div>
+        </div>
+
+        <div class="bm-table">
+          <table>
+            <thead>
+              <tr><th>Metric</th><th>Formula</th><th style="color:var(--bad)">Below Threshold</th><th style="color:var(--good)">Target</th><th style="color:var(--elite)">Elite</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">ARR Growth (≤$25M)</td>
+                <td>YoY ARR increase / Prior year ARR</td>
+                <td><span class="badge badge-bad">&lt;60%</span></td>
+                <td><span class="badge badge-good">80–120%</span></td>
+                <td><span class="badge badge-elite">&gt;120%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">ARR Growth ($25–$50M)</td>
+                <td>YoY ARR increase / Prior year ARR</td>
+                <td><span class="badge badge-bad">&lt;40%</span></td>
+                <td><span class="badge badge-good">50–80%</span></td>
+                <td><span class="badge badge-elite">&gt;80%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">ARR Growth ($50–$100M)</td>
+                <td>YoY ARR increase / Prior year ARR</td>
+                <td><span class="badge badge-bad">&lt;30%</span></td>
+                <td><span class="badge badge-good">35–60%</span></td>
+                <td><span class="badge badge-elite">&gt;60%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Rule of 40</td>
+                <td>ARR growth % + FCF margin %</td>
+                <td><span class="badge badge-bad">&lt;20</span></td>
+                <td><span class="badge badge-good">40+</span></td>
+                <td><span class="badge badge-elite">60+</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="mrr-movements">MRR Movement Breakdown</h3>
+        <p>Net MRR change is a composite of five distinct movements. Understanding the breakdown is essential for diagnosing growth trajectory.</p>
+
+        <div class="info-row">
+          <div class="info-label">New MRR</div>
+          <div class="info-value">Revenue from new customers acquired this period. The primary output of Sales and Marketing investment.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Expansion MRR</div>
+          <div class="info-value">Upsell and cross-sell from existing customers. At NRR &gt;120%, expansion is covering most of the churn — which is the optimal state.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Contraction MRR</div>
+          <div class="info-value">Downgrades. Often a leading indicator of full churn risk. Customers contracting should trigger CS intervention immediately.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Churned MRR</div>
+          <div class="info-value">Revenue lost from cancellations. Target: &lt;8% annually (logo). &lt;5% MRR churn annually for healthy growth.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Reactivated MRR</div>
+          <div class="info-value">Returning churned customers. Usually small. A meaningful reactivation rate signals product-market fit improvement.</div>
+        </div>
+
+        <h3 id="revenue-quality">Revenue Quality</h3>
+        <div class="callout callout-insight">
+          <div class="label callout-label">Key Insight</div>
+          <p>Two companies can have identical ARR and growth rates but radically different business quality. NRR is the indicator that separates them. A company with NRR &gt;120% can slow new logo acquisition and still grow. A company with NRR &lt;90% must run faster just to stay still.</p>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- FUNNEL METRICS -->
+      <section class="section" id="funnel">
+        <h2>Funnel Metrics</h2>
+        <p>Funnel metrics measure how efficiently your go-to-market motion converts demand into revenue. Every conversion rate is a diagnostic lever — falling rates identify where to intervene.</p>
+
+        <div class="bm-table">
+          <table>
+            <thead>
+              <tr><th>Stage Conversion</th><th>Below Threshold</th><th>Target (B2B SaaS SMB)</th><th>Elite</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">MQL → SQL</td>
+                <td><span class="badge badge-bad">&lt;8%</span></td>
+                <td><span class="badge badge-good">10–25%</span></td>
+                <td><span class="badge badge-elite">&gt;30%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">SQL → Opportunity</td>
+                <td><span class="badge badge-bad">&lt;50%</span></td>
+                <td><span class="badge badge-good">60–80%</span></td>
+                <td><span class="badge badge-elite">&gt;85%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Opportunity → Won (Win Rate)</td>
+                <td><span class="badge badge-bad">&lt;15%</span></td>
+                <td><span class="badge badge-good">20–30%</span></td>
+                <td><span class="badge badge-elite">&gt;35%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Demo → Opportunity</td>
+                <td><span class="badge badge-bad">&lt;30%</span></td>
+                <td><span class="badge badge-good">40–60%</span></td>
+                <td><span class="badge badge-elite">&gt;65%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Trial → Paid (PLG)</td>
+                <td><span class="badge badge-bad">&lt;5%</span></td>
+                <td><span class="badge badge-good">8–15%</span></td>
+                <td><span class="badge badge-elite">&gt;20%</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-warning">
+          <div class="label callout-label">Common Mistake</div>
+          <p>Most teams focus entirely on MQL volume and win rate. <strong>The most impactful conversion rate to optimize is usually SQL → Opportunity.</strong> Improving discovery quality at the top of the sales funnel compounds through every downstream metric.</p>
+        </div>
+
+        <h3 id="conversion">Diagnosing Conversion Problems</h3>
+        <div class="info-row">
+          <div class="info-label">MQL → SQL falling</div>
+          <div class="info-value">Check: ICP definition drift, marketing lead quality, SDR capacity or skill gap. If MQL volume is high but SQL conversion is low, Marketing is generating volume, not quality.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Win Rate falling</div>
+          <div class="info-value">Check: competition, qualification quality, discovery depth, pricing, or champion strength. A falling win rate in competitive accounts is different from a falling win rate in uncontested accounts — diagnose separately.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Win Rate rising unexpectedly</div>
+          <div class="info-value">Check for sandbagging — are AEs only submitting the deals they know they'll win? Also check if ICP got narrower without intentional decision. High win rate + low volume = too conservative ICP.</div>
+        </div>
+
+        <h3 id="velocity">Pipeline Velocity</h3>
+        <div class="callout callout-insight">
+          <div class="label callout-label">Formula</div>
+          <p><strong>Pipeline Velocity ($/day) = (Opportunities × Win Rate × Avg Deal Size) ÷ Sales Cycle (days)</strong><br><br>
+          Example: 100 opps × 25% × $30,000 ÷ 60 days = <strong>$12,500/day</strong>. Annualized = $4.56M per quarter.<br>
+          Velocity should be tracked weekly and compared period over period. A falling velocity number 8 weeks before quarter end is a hard warning signal.</p>
+        </div>
+
+        <h3 id="deal-age">Deal Age &amp; Slippage</h3>
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Segment</th><th>Average Sales Cycle</th><th>Stage Age Flag</th><th>Action at Flag</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">SMB (&lt;$15K ACV)</td>
+                <td>14–30 days</td>
+                <td>&gt;14 days in any stage</td>
+                <td>Manager review, offer assist or discount authority</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Mid-Market ($15K–$75K)</td>
+                <td>45–90 days</td>
+                <td>&gt;21 days in Stage 1–2, &gt;30 in Stage 3–4</td>
+                <td>Deal inspection with RevOps, escalation path</td>
+              </tr>
+              <tr>
+                <td class="col-metric">Commercial ($75K–$150K)</td>
+                <td>60–120 days</td>
+                <td>&gt;30 days in any stage</td>
+                <td>Multi-threading check, EB access verification</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- FORECASTING METRICS -->
+      <section class="section" id="forecasting">
+        <h2>Forecasting Metrics</h2>
+
+        <div class="bm-table">
+          <table>
+            <thead>
+              <tr><th>Metric</th><th>Formula</th><th>Below</th><th>Target</th><th>Elite</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">Forecast Accuracy</td>
+                <td>1 – |Actual – Forecast| / Forecast</td>
+                <td><span class="badge badge-bad">&lt;75%</span></td>
+                <td><span class="badge badge-good">85–92%</span></td>
+                <td><span class="badge badge-elite">&gt;92%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Pipeline Coverage</td>
+                <td>Pipeline Value / Revenue Target</td>
+                <td><span class="badge badge-bad">&lt;3×</span></td>
+                <td><span class="badge badge-good">3–5×</span></td>
+                <td><span class="badge badge-elite">5–6×</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Forecast Bias (over)</td>
+                <td>(Forecast – Actual) / Actual</td>
+                <td><span class="badge badge-bad">&gt;20%</span></td>
+                <td><span class="badge badge-good">&lt;10%</span></td>
+                <td><span class="badge badge-elite">&lt;5%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Commit Accuracy (AE level)</td>
+                <td>Actual closed / AE's committed amount</td>
+                <td><span class="badge badge-bad">&lt;70%</span></td>
+                <td><span class="badge badge-good">80–95%</span></td>
+                <td><span class="badge badge-elite">&gt;95%</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="coverage">Pipeline Coverage Diagnostic</h3>
+        <div class="two-col" style="margin-top:var(--sp-4)">
+          <div class="callout callout-danger" style="margin:0">
+            <div class="label callout-label">Below 3× — Critical</div>
+            <p>At 30% win rate, a 3× pipeline means closing every deal leaves you exactly at target with zero buffer. Any slippage = miss. This is not a pipeline health metric — it is a miss probability.</p>
+          </div>
+          <div class="callout callout-good" style="margin:0">
+            <div class="label callout-label">Above 5× — Investigate</div>
+            <p>High coverage sounds safe, but above 5× often signals a qualification problem. Are deals being added to pipeline too early? Is the close date discipline broken? High coverage with low win rate is the worst combination.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- EFFICIENCY METRICS -->
+      <section class="section" id="efficiency">
+        <h2>Efficiency Metrics</h2>
+        <p>Efficiency metrics measure how much it costs to generate and keep a dollar of revenue. In the current environment, efficiency metrics have become as important as growth metrics for investors and boards.</p>
+
+        <div class="metric-grid">
+          <div class="metric-card">
+            <div class="mc-label">CAC Payback Period</div>
+            <div class="mc-value">&lt;18mo</div>
+            <div class="mc-sub">Good. Elite is &lt;12 months.</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">Magic Number</div>
+            <div class="mc-value">&gt;0.75</div>
+            <div class="mc-sub">Efficient GTM. Below 0.5 = fix before scaling.</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">LTV/CAC Ratio</div>
+            <div class="mc-value">3–5×</div>
+            <div class="mc-sub">Good. Below 3× = unsustainable. Above 5× = under-investing.</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">Sales Efficiency</div>
+            <div class="mc-value">0.6–1.0</div>
+            <div class="mc-sub">New ARR / S&amp;M spend. Elite SaaS &gt;1.0.</div>
+          </div>
+        </div>
+
+        <div class="bm-table">
+          <table>
+            <thead>
+              <tr><th>Metric</th><th>Formula</th><th>Below</th><th>Target</th><th>Elite</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">CAC (Blended)</td>
+                <td>(S&amp;M spend) / New customers acquired</td>
+                <td>Context-dependent</td>
+                <td>Payback &lt;18mo</td>
+                <td>Payback &lt;12mo</td>
+              </tr>
+              <tr>
+                <td class="col-metric">CAC Payback</td>
+                <td>CAC / (ACV × Gross Margin)</td>
+                <td><span class="badge badge-bad">&gt;24mo</span></td>
+                <td><span class="badge badge-good">12–18mo</span></td>
+                <td><span class="badge badge-elite">&lt;12mo</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Magic Number</td>
+                <td>Net New ARR × 4 / Prior Q S&amp;M spend</td>
+                <td><span class="badge badge-bad">&lt;0.5</span></td>
+                <td><span class="badge badge-good">0.75–1.5</span></td>
+                <td><span class="badge badge-elite">&gt;1.5</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">LTV / CAC</td>
+                <td>LTV / CAC</td>
+                <td><span class="badge badge-bad">&lt;3×</span></td>
+                <td><span class="badge badge-good">3–5×</span></td>
+                <td><span class="badge badge-elite">&gt;5×</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Revenue per FTE</td>
+                <td>ARR / Total headcount</td>
+                <td><span class="badge badge-bad">&lt;$100K</span></td>
+                <td><span class="badge badge-good">$150–$250K</span></td>
+                <td><span class="badge badge-elite">&gt;$300K</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="magic-number">Magic Number — The Growth Efficiency Signal</h3>
+        <p>The Magic Number tells you how many dollars of ARR are generated for every dollar of Sales &amp; Marketing spend. It is the most direct measure of GTM efficiency.</p>
+        <div class="info-row">
+          <div class="info-label">Magic Number &lt;0.5</div>
+          <div class="info-value">Stop scaling S&amp;M spend immediately. Fix unit economics, ICP, or process before adding capacity. Every additional dollar is destroying value.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Magic Number 0.5–0.75</div>
+          <div class="info-value">Proceed cautiously. Identify the specific inefficiency (CAC by channel, win rate by segment) before increasing spend.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Magic Number 0.75–1.5</div>
+          <div class="info-value">Healthy range. Scale S&amp;M spend with confidence. Monitor CAC payback and ensure NRR remains stable.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Magic Number &gt;1.5</div>
+          <div class="info-value">You may be under-investing. Explore accelerating S&amp;M spend — returns are above average and you may be leaving growth on the table.</div>
+        </div>
+
+        <div class="snapshot">
+          <div class="snapshot-lbl">Before / After — $22M ARR PLG Company</div>
+          <p>Magic Number was 0.38 and CAC payback sat at 29 months — well outside sustainable range. The GTM team assumed the problem was SDR headcount and was about to add four new reps. Investigation revealed that 65% of S&M spend was allocated to enterprise field events with no measurable pipeline return, and the product's free-to-paid conversion rate was 4% against an 8–15% industry target. Reallocating 40% of event budget to in-app onboarding improvements and automated activation sequences brought the Magic Number to 0.74 and payback to 19 months in two quarters — without adding a single sales hire.</p>
+        </div>
+
+        <h3 id="rep-productivity">Rep Productivity Metrics</h3>
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Metric</th><th>Below</th><th>Target</th><th>Elite</th></tr></thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">Quota Attainment (% reps at quota)</td>
+                <td><span class="badge badge-bad">&lt;55%</span></td>
+                <td><span class="badge badge-good">68–80%</span></td>
+                <td><span class="badge badge-elite">&gt;80%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">AE Ramp Time (SMB/MM)</td>
+                <td><span class="badge badge-bad">&gt;6mo</span></td>
+                <td><span class="badge badge-good">3–4mo</span></td>
+                <td><span class="badge badge-elite">&lt;3mo</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Quota-to-OTE Ratio</td>
+                <td><span class="badge badge-bad">&lt;4×</span></td>
+                <td><span class="badge badge-good">4–6×</span></td>
+                <td><span class="badge badge-elite">6–8×</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">AE Pipeline Coverage (self-sourced)</td>
+                <td><span class="badge badge-bad">&lt;2×</span></td>
+                <td><span class="badge badge-good">2.5–3.5×</span></td>
+                <td><span class="badge badge-elite">&gt;4×</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- RETENTION METRICS -->
+      <section class="section" id="retention">
+        <h2>Retention &amp; Expansion Metrics</h2>
+        <p>Retention metrics are the most durable indicators of product-market fit and customer success quality. NRR is the most important single metric for a recurring revenue business — more predictive of long-term value than growth rate alone.</p>
+
+        <div class="metric-grid">
+          <div class="metric-card">
+            <div class="mc-label">Net Revenue Retention</div>
+            <div class="mc-value" style="color:var(--good)">110%+</div>
+            <div class="mc-sub">Target floor. Elite B2B SaaS: 120–130%.</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">Gross Revenue Retention</div>
+            <div class="mc-value" style="color:var(--good)">85%+</div>
+            <div class="mc-sub">GRR ceiling: 100%. Below 80% is high churn risk.</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">Logo Churn Rate</div>
+            <div class="mc-value">&lt;10%</div>
+            <div class="mc-sub">Annual. Below 7% is strong. Above 15% is a retention crisis.</div>
+          </div>
+          <div class="metric-card">
+            <div class="mc-label">Expansion % of ARR</div>
+            <div class="mc-value">20–30%</div>
+            <div class="mc-sub">Target share of total ARR from expansion. Elite: &gt;35%.</div>
+          </div>
+        </div>
+
+        <div class="bm-table">
+          <table>
+            <thead>
+              <tr><th>Metric</th><th>Formula</th><th>Below</th><th>Target</th><th>Elite</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">Net Revenue Retention (NRR)</td>
+                <td>(Begin ARR + Expansion – Contraction – Churn) / Begin ARR</td>
+                <td><span class="badge badge-bad">&lt;95%</span></td>
+                <td><span class="badge badge-good">110–120%</span></td>
+                <td><span class="badge badge-elite">&gt;125%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Gross Revenue Retention (GRR)</td>
+                <td>(Begin ARR – Contraction – Churn) / Begin ARR</td>
+                <td><span class="badge badge-bad">&lt;80%</span></td>
+                <td><span class="badge badge-good">85–92%</span></td>
+                <td><span class="badge badge-elite">&gt;93%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Annual Logo Churn</td>
+                <td>Churned logos / Begin logos</td>
+                <td><span class="badge badge-bad">&gt;15%</span></td>
+                <td><span class="badge badge-good">5–10%</span></td>
+                <td><span class="badge badge-elite">&lt;5%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Time-to-Value (TTV)</td>
+                <td>Days from contract to first value milestone</td>
+                <td><span class="badge badge-bad">&gt;90 days</span></td>
+                <td><span class="badge badge-good">14–45 days</span></td>
+                <td><span class="badge badge-elite">&lt;14 days</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="churn">Churn Analysis Framework</h3>
+        <p>Not all churn is equal. Diagnosing churn by cause determines the correct intervention — and the correct team to own it.</p>
+        <div class="info-row">
+          <div class="info-label">Product-fit churn</div>
+          <div class="info-value">Customer bought for a use case the product doesn't actually solve. Fix: ICP tightening, better pre-sales qualification, clearer product positioning. RevOps surfaces this via win/loss analysis.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Onboarding churn</div>
+          <div class="info-value">Customer didn't achieve value before renewal decision. Fix: CS capacity, onboarding playbook, TTV reduction. Correlates strongly with time-to-first-value metrics.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Economic churn</div>
+          <div class="info-value">Budget cuts, company downsizing, or M&amp;A. Partially unavoidable. Mitigation: multi-threading, executive relationships, ROI documentation created during onboarding.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Competitive churn</div>
+          <div class="info-value">Customer switched to a competitor. Fix: product roadmap, pricing review, CS engagement model. RevOps tracks and surfaces competitive loss data quarterly.</div>
+        </div>
+
+        <h3 id="expansion">Expansion Revenue</h3>
+        <div class="callout callout-insight">
+          <div class="label callout-label">Key Insight</div>
+          <p>Companies where expansion revenue exceeds 25% of total new ARR have structurally lower CAC, better NRR, and more predictable growth than companies dependent on new logos. If expansion is below 15% of ARR at $30M+, the CS function needs a commercial mandate — not just a retention mandate.</p>
+        </div>
+
+        <div class="snapshot">
+          <div class="snapshot-lbl">Before / After — $35M ARR Vertical SaaS</div>
+          <p>NRR had stalled at 94% for three quarters — churn was exceeding expansion revenue, requiring the sales team to run faster just to hold ARR flat. CS had a pure support mandate with no commercial accountability and no expansion quota. After adding a revenue target to CS (expansion upsell only), building a quarterly expansion play triggered by product usage signals, and creating a structured at-risk customer playbook for accounts below health score thresholds — NRR reached 108% within 12 months. Total CS headcount did not increase.</p>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- PLG METRICS -->
+      <section class="section" id="plg">
+        <h2>Product-Led Growth Metrics</h2>
+        <p>PLG companies require a different metrics framework. The product funnel replaces the traditional sales funnel — acquisition, activation, retention, and expansion all happen through the product.</p>
+
+        <div class="bm-table">
+          <table>
+            <thead>
+              <tr><th>Metric</th><th>Definition</th><th>Target</th><th>Elite</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-metric">PQL Rate</td>
+                <td>% of trials/freemium users who hit product qualified lead threshold</td>
+                <td><span class="badge badge-good">15–25%</span></td>
+                <td><span class="badge badge-elite">&gt;30%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Trial → Paid Conversion</td>
+                <td>Free/trial users who convert to paid</td>
+                <td><span class="badge badge-good">8–15%</span></td>
+                <td><span class="badge badge-elite">&gt;20%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Time to Activation</td>
+                <td>Time from sign-up to first activation event</td>
+                <td><span class="badge badge-good">&lt;24 hours</span></td>
+                <td><span class="badge badge-elite">&lt;4 hours</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Product Qualified Lead (PQL) → Won</td>
+                <td>PQL win rate from sales-assisted motion</td>
+                <td><span class="badge badge-good">30–40%</span></td>
+                <td><span class="badge badge-elite">&gt;45%</span></td>
+              </tr>
+              <tr>
+                <td class="col-metric">Self-Serve Revenue %</td>
+                <td>% of ARR with no sales touch</td>
+                <td>Context-dependent</td>
+                <td>Track trend, optimize for unit economics</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="source-note">
+        <strong>Sources:</strong> OpenView SaaS Benchmarks 2024, SaaStr Annual Revenue Benchmarks, Pavilion RevOps Benchmark Report, KeyBanc Capital Markets SaaS Survey, Bain &amp; Company B2B SaaS metrics research. Benchmarks represent median and top-quartile performance among B2B SaaS companies at $10M–$100M ARR. Individual results vary by segment, motion (sales-led vs. PLG), and market conditions.
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">ROS</div>
+          <div class="logo-text-wrap">
+            <div class="logo-name">RevOps OS</div>
+            <div class="logo-tagline">Revenue Operating System</div>
+          </div>
+        </div>
+        <p class="footer-desc">The definitive operating playbook for RevOps leaders at SMB tech companies scaling from $10M to $100M ARR.</p>
+        <p class="footer-author">Curated by <a href="about.html">Ittay Yaffe</a> &middot; Global RevOps Specialist</p>
+      </div>
+      <div class="footer-col">
+        <h4>Metrics</h4>
+        <a href="#revenue">Revenue Metrics</a>
+        <a href="#funnel">Funnel Metrics</a>
+        <a href="#forecasting">Forecast Metrics</a>
+        <a href="#efficiency">Efficiency Metrics</a>
+        <a href="#retention">Retention Metrics</a>
+      </div>
+      <div class="footer-col">
+        <h4>Playbook</h4>
+        <a href="playbook.html">RevOps Playbook</a>
+        <a href="reporting.html">Reporting Templates</a>
+        <a href="planning.html">Planning Models</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="stack.html">Tools &amp; Stack</a>
+        <a href="ai.html">AI in RevOps</a>
+        <a href="resources.html">Glossary</a>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 RevOps OS · Built for SMB Tech Revenue Leaders</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

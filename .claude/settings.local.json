@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api *)",
+      "WebFetch(domain:api.github.com)",
+      "Bash(pandoc --track-changes=all \"file1_ready-to-use.docx\" -o \"file1.md\")",
+      "Bash(pandoc --track-changes=all \"file2_web-creation.docx\" -o \"file2.md\")",
+      "Bash(pandoc --track-changes=all \"file3_master-blueprint.docx\" -o \"file3.md\")",
+      "Bash(pandoc --track-changes=all \"file4_website-structure.docx\" -o \"file4.md\")",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}

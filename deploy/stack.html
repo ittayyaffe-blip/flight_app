@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tools &amp; Stack — RevOps OS</title>
+<meta name="description" content="RevOps tech stack guide for SMB tech companies: tools by category, by company stage, and best stack recommendations for sales-led, PLG, and hybrid motions.">
+<meta property="og:title" content="Tools & Stack — RevOps OS">
+<meta property="og:description" content="RevOps tech stack recommendations by ARR stage for $10M–$100M SMB tech companies.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">ROS</div>
+      <div class="logo-text-wrap">
+        <div class="logo-name">RevOps OS</div>
+        <div class="logo-tagline">Revenue Operating System</div>
+      </div>
+    </a>
+    <nav class="nav-primary">
+      <a href="index.html">Home</a>
+      <a href="playbook.html">RevOps Playbook</a>
+      <a href="metrics.html">Metrics &amp; Benchmarks</a>
+      <a href="stack.html" class="active">Tools &amp; Stack</a>
+      <a href="reporting.html">Reporting</a>
+      <a href="planning.html">Planning</a>
+      <a href="ai.html">AI in RevOps</a>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">☾</button>
+      <button class="icon-btn" data-search aria-label="Search (⌘K)">⌕</button>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <a href="playbook.html" class="btn btn-outline">Playbook</a>
+      <a href="reporting.html" class="btn btn-primary">Templates</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-wrap">
+  <aside class="sidebar">
+    <div class="sb-group">
+      <div class="sb-group-label">By Category</div>
+      <nav>
+        <a href="#crm" class="sb-link active"><span class="dot"></span>CRM</a>
+        <a href="#forecasting-tools" class="sb-link"><span class="dot"></span>Forecasting &amp; Intelligence</a>
+        <a href="#bi" class="sb-link"><span class="dot"></span>BI &amp; Reporting</a>
+        <a href="#sales-engagement" class="sb-link"><span class="dot"></span>Sales Engagement</a>
+        <a href="#automation" class="sb-link"><span class="dot"></span>Automation &amp; Integration</a>
+        <a href="#cpq" class="sb-link"><span class="dot"></span>CPQ &amp; Revenue</a>
+        <a href="#cs-tools" class="sb-link"><span class="dot"></span>Customer Success</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">By Stage</div>
+      <nav>
+        <a href="#stage-10-25" class="sb-link"><span class="dot"></span>$10M – $25M ARR</a>
+        <a href="#stage-25-50" class="sb-link"><span class="dot"></span>$25M – $50M ARR</a>
+        <a href="#stage-50-100" class="sb-link"><span class="dot"></span>$50M – $100M ARR</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Best Stack For...</div>
+      <nav>
+        <a href="#sales-led" class="sb-link"><span class="dot"></span>Sales-Led</a>
+        <a href="#plg-stack" class="sb-link"><span class="dot"></span>Product-Led Growth</a>
+        <a href="#hybrid-stack" class="sb-link"><span class="dot"></span>Hybrid</a>
+      </nav>
+    </div>
+    <div class="sb-divider"></div>
+    <div class="sb-group">
+      <div class="sb-group-label">Principles</div>
+      <nav>
+        <a href="#principles" class="sb-link"><span class="dot"></span>Stack Design Principles</a>
+        <a href="#evaluation" class="sb-link"><span class="dot"></span>How to Evaluate Tools</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+
+      <div class="pg-header">
+        <div class="label">Tools &amp; Stack</div>
+        <h1>The RevOps tech stack for scaling SMB tech</h1>
+        <p class="lead">Tool selection is the third most important RevOps decision — after process and data model. A great stack running a broken process will surface bad data faster. Fix the process first. Then pick the tools.</p>
+      </div>
+
+      <div class="callout callout-warning">
+        <div class="label callout-label">Principle</div>
+        <p><strong>CRM hygiene is not a tooling problem — it is a management problem.</strong> Before adding any tool to your stack, ensure your existing tools have enforced required fields, defined stage criteria, and are audited monthly. A second tool on top of a broken CRM creates two sources of bad data.</p>
+      </div>
+
+      <!-- BY CATEGORY -->
+      <section class="section" id="crm">
+        <h2>CRM</h2>
+        <p>The CRM is the system of record for all revenue operations. Everything downstream — forecasting, reporting, commission calculations, territory management — depends on CRM data quality. It is the most important infrastructure decision in RevOps.</p>
+
+        <div class="tool-table">
+          <table>
+            <thead>
+              <tr><th>Tool</th><th>Best For</th><th>Stage</th><th>Tier</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tool-name">Salesforce Sales Cloud</span></td>
+                <td>Mid-Market and above, complex sales motions</td>
+                <td>$20M+</td>
+                <td><span class="tier-dot tier-essential"></span>Essential</td>
+                <td>Industry standard. Most integrations. Requires dedicated admin at scale.</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">HubSpot CRM</span></td>
+                <td>SMB and early-stage, full funnel visibility</td>
+                <td>$5M–$40M</td>
+                <td><span class="tier-dot tier-essential"></span>Essential</td>
+                <td>Best ease of use. Strong marketing integration. Outgrown around $40M for complex orgs.</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Pipedrive</span></td>
+                <td>Small sales teams, simple pipeline management</td>
+                <td>&lt;$15M</td>
+                <td><span class="tier-dot tier-optional"></span>Optional</td>
+                <td>Simple, affordable. Limited reporting and customization at scale.</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Attio</span></td>
+                <td>Modern CRM, data-forward teams</td>
+                <td>$5M–$30M</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+                <td>Highly flexible data model. Strong for relationship-driven sales. Growing ecosystem.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>CRM Selection Decision Framework</h3>
+        <div class="info-row">
+          <div class="info-label">Choose Salesforce if...</div>
+          <div class="info-value">You have complex sales stages, multiple products, territory management, multi-currency, or need deep integrations with enterprise systems. Plan for $15–30K/year minimum + admin cost.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Choose HubSpot if...</div>
+          <div class="info-value">You want the CRM and marketing automation in one system, have a SMB sales motion, and value ease of adoption. Best total cost of ownership under $30M ARR.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Migrate when...</div>
+          <div class="info-value">You're spending more time working around your CRM than in it. Or when reporting requirements exceed what your current CRM can produce without significant manual work. Migrations are expensive — plan 3–6 months minimum.</div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="forecasting-tools">
+        <h2>Forecasting &amp; Revenue Intelligence</h2>
+        <p>Revenue intelligence tools use AI to analyze deal activity, flag risk, and improve forecast accuracy. At $25M+ ARR with a sales team of 10+, the ROI is typically clear within two quarters.</p>
+
+        <div class="tool-table">
+          <table>
+            <thead>
+              <tr><th>Tool</th><th>Best For</th><th>Stage</th><th>Tier</th><th>Key Capability</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tool-name">Clari</span></td>
+                <td>Enterprise-grade AI forecasting</td>
+                <td>$30M+</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+                <td>AI-powered call-level forecast, deal inspection, risk scoring</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Gong</span></td>
+                <td>Conversation intelligence, deal coaching</td>
+                <td>$15M+</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+                <td>Call recording, deal risk signals, rep coaching, forecast input</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Chorus (ZoomInfo)</span></td>
+                <td>Mid-market conversation intelligence</td>
+                <td>$15M–$60M</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+                <td>Call analysis, moment tracking, CRM integration</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Aviso</span></td>
+                <td>AI forecasting alternative to Clari</td>
+                <td>$25M+</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+                <td>AI deal scoring, what-if modeling, multi-CRM support</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="bi">
+        <h2>BI &amp; Reporting</h2>
+        <p>Your CRM is not a reporting tool. At $20M+ ARR, a dedicated BI layer is required to combine CRM, marketing, and financial data into the single source of truth that executives rely on.</p>
+
+        <div class="tool-table">
+          <table>
+            <thead>
+              <tr><th>Tool</th><th>Best For</th><th>Stage</th><th>Tier</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tool-name">Looker</span></td>
+                <td>Data-mature teams, complex modeling</td>
+                <td>$30M+</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+                <td>Best-in-class semantic layer. Requires data engineer or analyst to operate.</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Tableau</span></td>
+                <td>Visual analytics, executive dashboards</td>
+                <td>$20M+</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+                <td>Strong visualization. Less flexible data model than Looker. Good for business users.</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Metabase</span></td>
+                <td>Self-serve analytics, cost-conscious teams</td>
+                <td>$5M–$30M</td>
+                <td><span class="tier-dot tier-essential"></span>Essential</td>
+                <td>Best value. Open source option available. Excellent for SQL-literate teams.</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Rows / Equals</span></td>
+                <td>Finance-style reporting, RevOps data work</td>
+                <td>Any</td>
+                <td><span class="tier-dot tier-optional"></span>Optional</td>
+                <td>Spreadsheet interface on live data. Ideal for RevOps analysts doing ad hoc modeling.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="sales-engagement">
+        <h2>Sales Engagement</h2>
+
+        <div class="tool-table">
+          <table>
+            <thead>
+              <tr><th>Tool</th><th>Best For</th><th>Stage</th><th>Tier</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tool-name">Outreach</span></td>
+                <td>Enterprise SDR &amp; AE workflow automation</td>
+                <td>$20M+</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+                <td>Best sequence management. Strong analytics. Heavy admin overhead.</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Salesloft</span></td>
+                <td>Full-cycle sales engagement</td>
+                <td>$15M+</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+                <td>Strong for AE workflows beyond SDR. Good conversation intelligence add-on.</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Apollo.io</span></td>
+                <td>Prospecting + engagement, SMB teams</td>
+                <td>$5M–$30M</td>
+                <td><span class="tier-dot tier-essential"></span>Essential</td>
+                <td>Best value tool combining data + sequencing. Excellent for lean teams.</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Instantly</span></td>
+                <td>High-volume outbound email</td>
+                <td>Any</td>
+                <td><span class="tier-dot tier-optional"></span>Optional</td>
+                <td>Deliverability-focused. Good for outbound-heavy motions. Simpler than Outreach.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="automation">
+        <h2>Automation &amp; Integration</h2>
+
+        <div class="tool-table">
+          <table>
+            <thead>
+              <tr><th>Tool</th><th>Use Case</th><th>Tier</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tool-name">Zapier / Make</span></td>
+                <td>No-code automation between tools. Lead routing, Slack alerts, field sync.</td>
+                <td><span class="tier-dot tier-essential"></span>Essential</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Workato</span></td>
+                <td>Enterprise-grade integration platform. Bi-directional sync, complex logic.</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced ($40M+)</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Census / Hightouch</span></td>
+                <td>Reverse ETL — push data from warehouse to CRM, sales tools, CS platforms.</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced ($30M+)</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">LeanData</span></td>
+                <td>Lead routing, account matching, SDR assignment logic at scale.</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced ($25M+)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="cpq">
+        <h2>CPQ &amp; Revenue Management</h2>
+
+        <div class="tool-table">
+          <table>
+            <thead>
+              <tr><th>Tool</th><th>Use Case</th><th>Stage</th><th>Tier</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tool-name">DealHub</span></td>
+                <td>CPQ + contract management. Strong for SMB scaling to MM.</td>
+                <td>$15M–$60M</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Salesforce CPQ</span></td>
+                <td>Native Salesforce pricing and quoting. Complex product catalogs.</td>
+                <td>$30M+</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">DocuSign / PandaDoc</span></td>
+                <td>eSignature and proposal management. Essential for any sales team.</td>
+                <td>Any</td>
+                <td><span class="tier-dot tier-essential"></span>Essential</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Stripe / Chargebee</span></td>
+                <td>Subscription billing, dunning, revenue recognition.</td>
+                <td>Any</td>
+                <td><span class="tier-dot tier-essential"></span>Essential</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" id="cs-tools">
+        <h2>Customer Success Tools</h2>
+
+        <div class="tool-table">
+          <table>
+            <thead>
+              <tr><th>Tool</th><th>Use Case</th><th>Stage</th><th>Tier</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tool-name">Gainsight</span></td>
+                <td>Enterprise CS platform. Health scoring, playbooks, QBR management.</td>
+                <td>$30M+</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">ChurnZero</span></td>
+                <td>Mid-market CS. Automation, health scores, in-app messaging.</td>
+                <td>$15M–$60M</td>
+                <td><span class="tier-dot tier-advanced"></span>Advanced</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Vitally</span></td>
+                <td>Modern CS platform. Strong Salesforce integration. Growing fast.</td>
+                <td>$10M–$50M</td>
+                <td><span class="tier-dot tier-essential"></span>Essential</td>
+              </tr>
+              <tr>
+                <td><span class="tool-name">Totango</span></td>
+                <td>Composable CS, good for multi-product companies.</td>
+                <td>$20M+</td>
+                <td><span class="tier-dot tier-optional"></span>Optional</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- BY STAGE -->
+      <section class="section" id="stage-10-25">
+        <h2>Stack by Stage: $10M – $25M ARR</h2>
+        <p>At this stage, simplicity beats sophistication. The goal is clean data, basic automation, and a reporting layer that lets you see the full funnel. Over-engineering the stack before the process is solid creates expensive technical debt.</p>
+
+        <div class="three-col">
+          <div class="card">
+            <div class="card-icon">🏗️</div>
+            <h3>Foundation (Required)</h3>
+            <p>CRM (HubSpot or Salesforce), eSignature (PandaDoc), billing (Stripe/Chargebee), email engagement (Apollo or Outreach), basic dashboards (HubSpot or Metabase).</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📊</div>
+            <h3>Reporting Layer</h3>
+            <p>Build your funnel report and pipeline review dashboard directly in your CRM. Avoid a separate BI tool until your data model is stable. Metabase works well as a first BI layer.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">⚡</div>
+            <h3>Automation</h3>
+            <p>Zapier for lead routing and Slack alerts. Nothing more complex until you have 20+ people touching the revenue process. Keep integrations minimal — every integration is a potential data quality risk.</p>
+          </div>
+        </div>
+
+        <p><strong>Estimated stack cost:</strong> $3,000–$8,000/month all-in. Prioritize process and headcount over tooling at this stage.</p>
+      </section>
+
+      <section class="section" id="stage-25-50">
+        <h2>Stack by Stage: $25M – $50M ARR</h2>
+        <p>This is the stage where revenue intelligence tools deliver clear ROI and a BI layer becomes necessary. Forecasting should shift from spreadsheets to a purpose-built tool.</p>
+
+        <div class="three-col">
+          <div class="card">
+            <div class="card-icon">🧠</div>
+            <h3>Add: Revenue Intelligence</h3>
+            <p>Gong or Clari. At 15+ AEs, the ROI on conversation intelligence and AI deal scoring is typically visible within one quarter. Start with Gong for call intelligence, add Clari for forecasting as you scale.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📈</div>
+            <h3>Add: Dedicated BI</h3>
+            <p>Looker or Tableau if you have a data analyst. Metabase if you don't. The goal: a single dashboard that shows the full funnel from MQL to NRR, updated daily without manual work.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🔄</div>
+            <h3>Add: CS Platform</h3>
+            <p>Vitally or ChurnZero once CS team reaches 5+ people. Health scoring is the first use case. Expansion playbooks come next. Do not start with Gainsight — it is overbuilt for this stage.</p>
+          </div>
+        </div>
+
+        <p><strong>Estimated stack cost:</strong> $12,000–$25,000/month. The jump from the previous stage reflects revenue intelligence and BI investments that pay for themselves in forecast accuracy and rep performance.</p>
+      </section>
+
+      <section class="section" id="stage-50-100">
+        <h2>Stack by Stage: $50M – $100M ARR</h2>
+        <p>At this stage, the stack should be fully integrated, data flows automatically between systems, and RevOps operates as a strategic intelligence function — not a data plumbing team.</p>
+
+        <div class="card-grid">
+          <div class="card">
+            <div class="card-icon">🏛️</div>
+            <h3>Data Warehouse</h3>
+            <p>Snowflake or BigQuery as the central data layer. All revenue data — CRM, billing, CS, product — flows into the warehouse. BI tools query from here, not from individual systems.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🔀</div>
+            <h3>Reverse ETL</h3>
+            <p>Census or Hightouch to push enriched data back to CRM and CS tools. Product usage data in Salesforce. Health scores auto-updated from warehouse. This is the infrastructure that powers proactive CS and sales motions.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">⚙️</div>
+            <h3>Enterprise Integration</h3>
+            <p>Workato or Boomi for enterprise-grade integration. Replace Zapier for critical flows. SOC 2-compliant, auditable, scalable to any complexity.</p>
+          </div>
+        </div>
+
+        <p><strong>Estimated stack cost:</strong> $30,000–$60,000/month. At this stage, the stack investment is dwarfed by the revenue impact of better forecasting, faster CS response, and automated pipeline management.</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- BEST STACK FOR -->
+      <section class="section" id="sales-led">
+        <h2>Best Stack: Sales-Led Growth</h2>
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Category</th><th>Recommended Tool</th><th>Why</th></tr></thead>
+            <tbody>
+              <tr><td class="col-metric">CRM</td><td>Salesforce</td><td>Territory management, opportunity management, comp integration</td></tr>
+              <tr><td class="col-metric">Forecasting</td><td>Clari</td><td>AI deal scoring, call-level forecast, pipeline inspection</td></tr>
+              <tr><td class="col-metric">Sales Engagement</td><td>Outreach</td><td>Full lifecycle sequences, AE + SDR workflows, analytics</td></tr>
+              <tr><td class="col-metric">Conversation Intel</td><td>Gong</td><td>Call recording, deal risk, competitive intelligence</td></tr>
+              <tr><td class="col-metric">BI</td><td>Looker</td><td>Complex funnel modeling, multi-source data</td></tr>
+              <tr><td class="col-metric">CS Platform</td><td>Gainsight or Vitally</td><td>Health scoring, expansion playbooks, renewal management</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="plg-stack">
+        <h2>Best Stack: Product-Led Growth</h2>
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Category</th><th>Recommended Tool</th><th>Why</th></tr></thead>
+            <tbody>
+              <tr><td class="col-metric">CRM</td><td>HubSpot or Salesforce</td><td>PQL routing, product-to-CRM sync, self-serve visibility</td></tr>
+              <tr><td class="col-metric">Product Analytics</td><td>Amplitude or Mixpanel</td><td>Activation tracking, feature adoption, PQL signals</td></tr>
+              <tr><td class="col-metric">Reverse ETL</td><td>Census</td><td>Push product usage into CRM, CS, and engagement tools</td></tr>
+              <tr><td class="col-metric">CS / In-app</td><td>Intercom or Pendo</td><td>In-product messaging, onboarding flows, health tracking</td></tr>
+              <tr><td class="col-metric">Billing</td><td>Stripe + RevenueCat</td><td>Self-serve billing, subscription management, expansion tracking</td></tr>
+              <tr><td class="col-metric">BI</td><td>Metabase or Looker</td><td>Product + revenue combined funnel analysis</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section" id="hybrid-stack">
+        <h2>Best Stack: Hybrid (PLG + Sales-Assisted)</h2>
+        <p>Hybrid motions require the product to drive initial adoption while sales accelerates expansion. The key infrastructure challenge is passing clean product signals to sales at the right moment.</p>
+        <div class="bm-table">
+          <table>
+            <thead><tr><th>Category</th><th>Recommended Tool</th><th>Why</th></tr></thead>
+            <tbody>
+              <tr><td class="col-metric">CRM</td><td>Salesforce</td><td>Handles both self-serve tracking and enterprise deal management</td></tr>
+              <tr><td class="col-metric">Product Analytics</td><td>Amplitude</td><td>PQL event tracking, usage segmentation, activation scoring</td></tr>
+              <tr><td class="col-metric">PQL Routing</td><td>LeanData + Census</td><td>Route product-qualified leads to correct rep with usage context</td></tr>
+              <tr><td class="col-metric">Sales Engagement</td><td>Apollo or Outreach</td><td>Trigger sequences based on product signals</td></tr>
+              <tr><td class="col-metric">Forecasting</td><td>Clari</td><td>Combine sales pipeline + PQL pipeline into single forecast view</td></tr>
+              <tr><td class="col-metric">CS</td><td>Vitally + Intercom</td><td>Health score in Vitally, in-product nudges in Intercom</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <!-- PRINCIPLES -->
+      <section class="section" id="principles">
+        <h2>Stack Design Principles</h2>
+        <div class="info-row">
+          <div class="info-label">Data model first</div>
+          <div class="info-value">Define your CRM data model — objects, fields, relationships — before selecting any tool. Every tool must fit the model, not reshape it.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Single source of truth</div>
+          <div class="info-value">One system owns each data type. CRM owns deal data. Billing owns revenue. Warehouse aggregates. Never let two systems own the same number.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Bi-directional sync is dangerous</div>
+          <div class="info-value">Bi-directional sync between CRM and any other tool creates conflict risk. Always designate a master system and sync one direction. Document which system wins in conflict.</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Adoption beats features</div>
+          <div class="info-value">A tool used by 80% of the team beats a superior tool used by 40%. Adoption is an ops design problem — build the workflow so using the tool correctly is the path of least resistance.</div>
+        </div>
+
+        <h3 id="evaluation">How to Evaluate Tools</h3>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-body">
+              <h4>Define the problem precisely</h4>
+              <p>What specific metric are you trying to move? What is the current state and target state? No problem statement = evaluating solutions to no defined problem.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-body">
+              <h4>Map the integration requirements</h4>
+              <p>List every system the new tool must connect to. Verify the integration is native (not Zapier). Check data direction and field mapping complexity before the demo.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-body">
+              <h4>Evaluate total cost, not license cost</h4>
+              <p>License + implementation + admin time + training + migration. Most tools are 2–3× the license cost when fully deployed. Budget accordingly.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <div class="step-body">
+              <h4>Run a structured pilot</h4>
+              <p>8–12 weeks, defined success metrics, 10–20% of the team. If it doesn't improve the target metric in the pilot, it won't improve it company-wide.</p>
+            </div>
+          </div>
+        </div>
+        <div class="snapshot">
+          <div class="snapshot-lbl">Before / After — $30M ARR PLG SaaS</div>
+          <p><strong>Before:</strong> Bought Clari at $30M ARR to fix forecast accuracy. CRM data was a mess — 60% of opportunities had no close date, 40% had no next step logged. Clari's AI had nothing reliable to learn from. Six months in, the AI forecast was less accurate than the VP's gut feel. Contract not renewed. <strong>After:</strong> Spent 90 days fixing data hygiene first: mandatory close date and next step fields enforced via Salesforce validation rules, pipeline review cadence formalized. Redeployed a forecasting tool in month four. Model accuracy reached 89% within two quarters because the data underneath it was finally clean.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark">ROS</div>
+          <div class="logo-text-wrap">
+            <div class="logo-name">RevOps OS</div>
+            <div class="logo-tagline">Revenue Operating System</div>
+          </div>
+        </div>
+        <p class="footer-desc">The definitive operating playbook for RevOps leaders at SMB tech companies scaling from $10M to $100M ARR.</p>
+        <p class="footer-author">Curated by <a href="about.html">Ittay Yaffe</a> &middot; Global RevOps Specialist</p>
+      </div>
+      <div class="footer-col">
+        <h4>Stack</h4>
+        <a href="#crm">CRM</a>
+        <a href="#forecasting-tools">Forecasting</a>
+        <a href="#bi">BI &amp; Reporting</a>
+        <a href="#sales-engagement">Sales Engagement</a>
+        <a href="#automation">Automation</a>
+      </div>
+      <div class="footer-col">
+        <h4>By Stage</h4>
+        <a href="#stage-10-25">$10M – $25M</a>
+        <a href="#stage-25-50">$25M – $50M</a>
+        <a href="#stage-50-100">$50M – $100M</a>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <a href="playbook.html">Playbook</a>
+        <a href="metrics.html">Metrics</a>
+        <a href="reporting.html">Reporting</a>
+        <a href="resources.html">Glossary</a>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 RevOps OS · Built for SMB Tech Revenue Leaders</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
